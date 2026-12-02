@@ -1,0 +1,34 @@
+{
+  "id": "laozi",
+  "name": "Laozi",
+  "tradition": "Chinese",
+  "has_texts": true,
+  "era": {
+    "text": "China, traditionally 6th c. BCE (text c. 4th c. BCE)",
+    "source": "https://en.wikipedia.org/wiki/Laozi"
+  },
+  "school": {
+    "text": "Daoism",
+    "source": "https://plato.stanford.edu/entries/laozi/"
+  },
+  "key_ideas": [
+    "wu wei (effortless action)",
+    "the Dao that can be named is not the eternal Dao",
+    "softness overcomes hardness",
+    "contentment and having few desires",
+    "the sage leads by not striving"
+  ],
+  "life_problem": {
+    "text": "According to the traditional account (Sima Qian), he was a keeper of the archives at the Zhou court and saw the dynasty declining.",
+    "source": "https://en.wikipedia.org/wiki/Laozi ; https://plato.stanford.edu/entries/laozi/"
+  },
+  "response": {
+    "text": "The legend says he left the court and travelled west; at the border pass the guard asked him to write down his teaching, and he wrote the Tao Te Ching. (His historical existence is uncertain.)",
+    "source": "https://en.wikipedia.org/wiki/Laozi ; https://plato.stanford.edu/entries/laozi/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Laozi",
+    "https://plato.stanford.edu/entries/laozi/"
+  ],
+  "verified": false
+}

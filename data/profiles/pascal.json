@@ -1,0 +1,34 @@
+{
+  "id": "pascal",
+  "name": "Blaise Pascal",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "France, 1623-1662",
+    "source": "https://en.wikipedia.org/wiki/Blaise_Pascal"
+  },
+  "school": {
+    "text": "Christian philosophy / Jansenism",
+    "source": "https://plato.stanford.edu/entries/pascal/"
+  },
+  "key_ideas": [
+    "all of humanity's problems stem from man's inability to sit quietly in a room alone",
+    "the heart has its reasons which reason does not know",
+    "man is a thinking reed",
+    "diversion (distraction) from our condition",
+    "the wager"
+  ],
+  "life_problem": {
+    "text": "He was ill for most of his life, and after a successful worldly career as a mathematician he felt empty; on the night of 23 November 1654 he had an intense religious experience.",
+    "source": "https://en.wikipedia.org/wiki/Blaise_Pascal ; https://plato.stanford.edu/entries/pascal/"
+  },
+  "response": {
+    "text": "He withdrew from worldly life, joined the Jansenist circle at Port-Royal, and worked on a defense of Christianity whose notes were published after his death as the Pensées.",
+    "source": "https://en.wikipedia.org/wiki/Blaise_Pascal ; https://plato.stanford.edu/entries/pascal/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Blaise_Pascal",
+    "https://plato.stanford.edu/entries/pascal/"
+  ],
+  "verified": false
+}

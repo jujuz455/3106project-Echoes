@@ -1,0 +1,34 @@
+{
+  "id": "mill",
+  "name": "John Stuart Mill",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Victorian Britain, 1806-1873",
+    "source": "https://en.wikipedia.org/wiki/John_Stuart_Mill"
+  },
+  "school": {
+    "text": "Utilitarianism / liberalism",
+    "source": "https://plato.stanford.edu/entries/mill/"
+  },
+  "key_ideas": [
+    "the greatest happiness principle",
+    "it is better to be Socrates dissatisfied than a fool satisfied",
+    "liberty to do what does not harm others",
+    "ask yourself whether you are happy, and you cease to be so",
+    "freedom of thought and discussion"
+  ],
+  "life_problem": {
+    "text": "Raised by his father in an extreme education program, at twenty he fell into a deep depression, realising that achieving all his goals would not make him happy.",
+    "source": "https://en.wikipedia.org/wiki/John_Stuart_Mill ; https://plato.stanford.edu/entries/mill/"
+  },
+  "response": {
+    "text": "He recovered through poetry (especially Wordsworth) and cultivating feelings, concluding that happiness comes by aiming at something else, and broadened utilitarianism to value higher pleasures.",
+    "source": "https://en.wikipedia.org/wiki/John_Stuart_Mill ; https://plato.stanford.edu/entries/mill/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+    "https://plato.stanford.edu/entries/mill/"
+  ],
+  "verified": false
+}

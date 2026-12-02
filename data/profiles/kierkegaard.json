@@ -1,0 +1,34 @@
+{
+  "id": "kierkegaard",
+  "name": "Søren Kierkegaard",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Denmark, 1813-1855",
+    "source": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+  },
+  "school": {
+    "text": "Existentialism (precursor), Christian philosophy",
+    "source": "https://plato.stanford.edu/entries/kierkegaard/"
+  },
+  "key_ideas": [
+    "anxiety is the dizziness of freedom",
+    "despair is the sickness unto death",
+    "life is understood backwards but lived forwards",
+    "the individual against the crowd",
+    "the leap of faith"
+  ],
+  "life_problem": {
+    "text": "He grew up under a melancholy, guilt-ridden father, lost his mother and five of his six siblings, and broke off his engagement to Regine Olsen; later he was mocked publicly by the satirical paper The Corsair.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard ; https://plato.stanford.edu/entries/kierkegaard/"
+  },
+  "response": {
+    "text": "He poured these struggles into a flood of books under pseudonyms about anxiety, despair and choice, and attacked the established church for making faith comfortable.",
+    "source": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard ; https://plato.stanford.edu/entries/kierkegaard/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard",
+    "https://plato.stanford.edu/entries/kierkegaard/"
+  ],
+  "verified": false
+}

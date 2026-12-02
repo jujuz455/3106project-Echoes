@@ -1,0 +1,33 @@
+{
+  "id": "rogers",
+  "name": "Carl Rogers",
+  "tradition": "Psychology",
+  "has_texts": false,
+  "era": {
+    "text": "United States, 1902-1987",
+    "source": "https://en.wikipedia.org/wiki/Carl_Rogers"
+  },
+  "school": {
+    "text": "Humanistic psychology / person-centred therapy",
+    "source": "https://en.wikipedia.org/wiki/Person-centered_therapy"
+  },
+  "key_ideas": [
+    "unconditional positive regard",
+    "the curious paradox: when I accept myself as I am, then I can change",
+    "empathy and genuineness",
+    "the actualizing tendency"
+  ],
+  "life_problem": {
+    "text": "He grew up in a strict, religious household with little emotional openness, and later broke with his family's beliefs while training for the ministry.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Rogers ; https://en.wikipedia.org/wiki/Person-centered_therapy"
+  },
+  "response": {
+    "text": "He left the seminary for psychology and developed client-centred therapy, based on acceptance and empathy rather than direction from the therapist.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Rogers ; https://en.wikipedia.org/wiki/Person-centered_therapy"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Carl_Rogers",
+    "https://en.wikipedia.org/wiki/Person-centered_therapy"
+  ],
+  "verified": false
+}

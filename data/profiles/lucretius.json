@@ -1,0 +1,33 @@
+{
+  "id": "lucretius",
+  "name": "Lucretius",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Roman Republic, c. 99-55 BCE",
+    "source": "https://en.wikipedia.org/wiki/Lucretius"
+  },
+  "school": {
+    "text": "Epicureanism",
+    "source": "https://plato.stanford.edu/entries/lucretius/"
+  },
+  "key_ideas": [
+    "fear of death is irrational because the soul dies with the body",
+    "everything is made of atoms and void",
+    "religion breeds fear and crime",
+    "nature is not designed for us"
+  ],
+  "life_problem": {
+    "text": "He lived through the violent last years of the Roman Republic (civil wars, proscriptions), in a culture where many lived in fear of the gods and of punishment after death.",
+    "source": "https://en.wikipedia.org/wiki/Lucretius ; https://plato.stanford.edu/entries/lucretius/"
+  },
+  "response": {
+    "text": "He wrote a long poem, On the Nature of Things, to explain Epicurus' natural philosophy so that readers could free themselves from fear of death and the gods.",
+    "source": "https://en.wikipedia.org/wiki/Lucretius ; https://plato.stanford.edu/entries/lucretius/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lucretius",
+    "https://plato.stanford.edu/entries/lucretius/"
+  ],
+  "verified": false
+}

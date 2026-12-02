@@ -1,0 +1,34 @@
+{
+  "id": "jung",
+  "name": "Carl Jung",
+  "tradition": "Psychology",
+  "has_texts": true,
+  "era": {
+    "text": "Switzerland, 1875-1961",
+    "source": "https://en.wikipedia.org/wiki/Carl_Jung"
+  },
+  "school": {
+    "text": "Analytical psychology",
+    "source": "https://en.wikipedia.org/wiki/The_Red_Book_(Jung)"
+  },
+  "key_ideas": [
+    "the collective unconscious",
+    "archetypes",
+    "the shadow",
+    "individuation (becoming whole)",
+    "introversion and extraversion"
+  ],
+  "life_problem": {
+    "text": "After his break with Freud in 1913 he lost friends and professional standing and went through a period of intense inner turmoil with disturbing visions.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Jung ; https://en.wikipedia.org/wiki/The_Red_Book_(Jung)"
+  },
+  "response": {
+    "text": "He confronted his inner images deliberately, recording them in what became the Red Book, and built his theory of the unconscious and individuation from this experience.",
+    "source": "https://en.wikipedia.org/wiki/Carl_Jung ; https://en.wikipedia.org/wiki/The_Red_Book_(Jung)"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Carl_Jung",
+    "https://en.wikipedia.org/wiki/The_Red_Book_(Jung)"
+  ],
+  "verified": false
+}

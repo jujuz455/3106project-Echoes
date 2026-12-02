@@ -1,0 +1,35 @@
+{
+  "id": "marcus_aurelius",
+  "name": "Marcus Aurelius",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Roman Empire, 121-180 CE",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+  },
+  "school": {
+    "text": "Stoicism",
+    "source": "https://iep.utm.edu/marcus/"
+  },
+  "key_ideas": [
+    "you have power over your mind, not outside events",
+    "everything is fleeting",
+    "do your duty without complaint",
+    "obstacles become the way",
+    "we are made for cooperation"
+  ],
+  "life_problem": {
+    "text": "As emperor he spent years fighting wars on the Danube frontier while the Antonine Plague killed many people across the empire; he also lost many of his children.",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Aurelius ; https://en.wikipedia.org/wiki/Meditations ; https://iep.utm.edu/marcus/"
+  },
+  "response": {
+    "text": "He kept a private notebook of Stoic exercises (the Meditations) to remind himself to stay calm, just and dutiful, and kept governing.",
+    "source": "https://en.wikipedia.org/wiki/Marcus_Aurelius ; https://en.wikipedia.org/wiki/Meditations ; https://iep.utm.edu/marcus/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+    "https://en.wikipedia.org/wiki/Meditations",
+    "https://iep.utm.edu/marcus/"
+  ],
+  "verified": false
+}

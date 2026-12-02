@@ -1,0 +1,34 @@
+{
+  "id": "kant",
+  "name": "Immanuel Kant",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Enlightenment Prussia, 1724-1804",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+  },
+  "school": {
+    "text": "German Idealism / Enlightenment",
+    "source": "https://plato.stanford.edu/entries/kant-moral/"
+  },
+  "key_ideas": [
+    "act only on a maxim you could will as a universal law",
+    "treat humanity always as an end, never merely as a means",
+    "dare to know (sapere aude)",
+    "a good will is good in itself",
+    "duty, not inclination, gives moral worth"
+  ],
+  "life_problem": {
+    "text": "He grew up poor in a strict Pietist family, struggled for years as an unpaid lecturer, and was fifty-seven before publishing his major work.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant ; https://plato.stanford.edu/entries/kant-moral/"
+  },
+  "response": {
+    "text": "He kept an extremely regular, disciplined life in Königsberg and built a moral philosophy based on reason and duty rather than feelings or rewards.",
+    "source": "https://en.wikipedia.org/wiki/Immanuel_Kant ; https://plato.stanford.edu/entries/kant-moral/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Immanuel_Kant",
+    "https://plato.stanford.edu/entries/kant-moral/"
+  ],
+  "verified": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "epictetus",
+  "name": "Epictetus",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Roman Empire, c. 50-135 CE",
+    "source": "https://en.wikipedia.org/wiki/Epictetus"
+  },
+  "school": {
+    "text": "Stoicism",
+    "source": "https://iep.utm.edu/epictetu/"
+  },
+  "key_ideas": [
+    "some things are in our power and others are not",
+    "we are disturbed not by things but by our opinions about them",
+    "freedom comes from wanting only what is in our power",
+    "play well the role you are given"
+  ],
+  "life_problem": {
+    "text": "He was born a slave, was lame in one leg, and was later banished from Rome when the emperor Domitian expelled the philosophers.",
+    "source": "https://en.wikipedia.org/wiki/Epictetus ; https://iep.utm.edu/epictetu/"
+  },
+  "response": {
+    "text": "He studied Stoicism under Musonius Rufus while still a slave, and after gaining his freedom and being exiled, opened his own school in Nicopolis, where his student Arrian recorded his teaching.",
+    "source": "https://en.wikipedia.org/wiki/Epictetus ; https://iep.utm.edu/epictetu/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Epictetus",
+    "https://iep.utm.edu/epictetu/"
+  ],
+  "verified": false
+}

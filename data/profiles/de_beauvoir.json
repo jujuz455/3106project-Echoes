@@ -1,0 +1,33 @@
+{
+  "id": "de_beauvoir",
+  "name": "Simone de Beauvoir",
+  "tradition": "Western",
+  "has_texts": false,
+  "era": {
+    "text": "France, 1908-1986",
+    "source": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir"
+  },
+  "school": {
+    "text": "Existentialism / feminism",
+    "source": "https://plato.stanford.edu/entries/beauvoir/"
+  },
+  "key_ideas": [
+    "one is not born, but rather becomes, a woman",
+    "freedom requires the freedom of others",
+    "the ethics of ambiguity",
+    "woman as 'the Other'"
+  ],
+  "life_problem": {
+    "text": "She grew up in a conservative bourgeois family whose fortunes declined, in a society that offered women few roles outside marriage.",
+    "source": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir ; https://plato.stanford.edu/entries/beauvoir/"
+  },
+  "response": {
+    "text": "She became a philosophy teacher and writer, lived an independent life, and analysed women's situation in The Second Sex (1949).",
+    "source": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir ; https://plato.stanford.edu/entries/beauvoir/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+    "https://plato.stanford.edu/entries/beauvoir/"
+  ],
+  "verified": false
+}

@@ -1,0 +1,35 @@
+{
+  "id": "socrates_plato",
+  "name": "Socrates (as written by Plato)",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Athens, c. 470-399 BCE (Plato c. 428-348 BCE)",
+    "source": "https://en.wikipedia.org/wiki/Socrates"
+  },
+  "school": {
+    "text": "Classical Greek philosophy",
+    "source": "https://plato.stanford.edu/entries/socrates/"
+  },
+  "key_ideas": [
+    "the unexamined life is not worth living",
+    "knowing that you do not know",
+    "care of the soul over wealth and reputation",
+    "it is better to suffer injustice than to do it",
+    "philosophy as preparation for death"
+  ],
+  "life_problem": {
+    "text": "Socrates was put on trial by his own city in 399 BCE for impiety and corrupting the young, and was sentenced to death.",
+    "source": "https://en.wikipedia.org/wiki/Socrates ; https://en.wikipedia.org/wiki/Trial_of_Socrates ; https://plato.stanford.edu/entries/socrates/"
+  },
+  "response": {
+    "text": "He refused to stop questioning people or to escape from prison, argued that a good person cannot truly be harmed, and calmly drank the hemlock; his student Plato wrote the dialogues and founded the Academy.",
+    "source": "https://en.wikipedia.org/wiki/Socrates ; https://en.wikipedia.org/wiki/Trial_of_Socrates ; https://plato.stanford.edu/entries/socrates/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Socrates",
+    "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+    "https://plato.stanford.edu/entries/socrates/"
+  ],
+  "verified": false
+}

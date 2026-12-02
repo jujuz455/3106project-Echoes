@@ -1,0 +1,35 @@
+{
+  "id": "augustine",
+  "name": "Augustine of Hippo",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Late Roman Empire, 354-430 CE",
+    "source": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
+  },
+  "school": {
+    "text": "Christian Neoplatonism",
+    "source": "https://plato.stanford.edu/entries/augustine/"
+  },
+  "key_ideas": [
+    "our heart is restless until it rests in God",
+    "evil as the absence of good",
+    "inner self-examination",
+    "the will is divided against itself",
+    "time exists in the mind"
+  ],
+  "life_problem": {
+    "text": "As a young man he felt torn between his ambition and sexual desires on one side and his search for truth on the other; he described years of restlessness and inner conflict.",
+    "source": "https://en.wikipedia.org/wiki/Augustine_of_Hippo ; https://en.wikipedia.org/wiki/Confessions_(Augustine) ; https://plato.stanford.edu/entries/augustine/"
+  },
+  "response": {
+    "text": "After a crisis in a garden in Milan he converted to Christianity in 386, gave up his career, became a bishop, and wrote the Confessions about his inner struggle.",
+    "source": "https://en.wikipedia.org/wiki/Augustine_of_Hippo ; https://en.wikipedia.org/wiki/Confessions_(Augustine) ; https://plato.stanford.edu/entries/augustine/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Augustine_of_Hippo",
+    "https://en.wikipedia.org/wiki/Confessions_(Augustine)",
+    "https://plato.stanford.edu/entries/augustine/"
+  ],
+  "verified": false
+}

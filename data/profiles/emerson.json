@@ -1,0 +1,34 @@
+{
+  "id": "emerson",
+  "name": "Ralph Waldo Emerson",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "United States, 1803-1882",
+    "source": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson"
+  },
+  "school": {
+    "text": "Transcendentalism",
+    "source": "https://plato.stanford.edu/entries/emerson/"
+  },
+  "key_ideas": [
+    "trust thyself (self-reliance)",
+    "imitation is suicide",
+    "nature as a source of spiritual truth",
+    "a foolish consistency is the hobgoblin of little minds",
+    "compensation: every loss has a gain"
+  ],
+  "life_problem": {
+    "text": "His young wife Ellen died of tuberculosis in 1831, and he came to doubt the church he served as a minister.",
+    "source": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson ; https://plato.stanford.edu/entries/emerson/"
+  },
+  "response": {
+    "text": "He resigned from the ministry, travelled to Europe, and returned to lecture and write essays urging people to trust their own intuition rather than tradition.",
+    "source": "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson ; https://plato.stanford.edu/entries/emerson/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson",
+    "https://plato.stanford.edu/entries/emerson/"
+  ],
+  "verified": false
+}

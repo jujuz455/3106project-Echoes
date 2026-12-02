@@ -1,0 +1,34 @@
+{
+  "id": "schopenhauer",
+  "name": "Arthur Schopenhauer",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Germany, 1788-1860",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer"
+  },
+  "school": {
+    "text": "Philosophical pessimism",
+    "source": "https://plato.stanford.edu/entries/schopenhauer/"
+  },
+  "key_ideas": [
+    "life swings like a pendulum between pain and boredom",
+    "the will is a blind striving",
+    "happiness is the absence of pain",
+    "what a man is matters more than what he has or what he represents",
+    "compassion as the basis of morality"
+  ],
+  "life_problem": {
+    "text": "His father died (probably suicide) when he was seventeen, he had a bitter relationship with his mother, and his main work was ignored for decades while his rival Hegel was famous.",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer ; https://plato.stanford.edu/entries/schopenhauer/"
+  },
+  "response": {
+    "text": "He lived alone and independently on his inheritance, kept writing, and late in life finally became famous with the popular essays in Parerga and Paralipomena.",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Schopenhauer ; https://plato.stanford.edu/entries/schopenhauer/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arthur_Schopenhauer",
+    "https://plato.stanford.edu/entries/schopenhauer/"
+  ],
+  "verified": false
+}

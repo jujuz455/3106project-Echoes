@@ -1,0 +1,35 @@
+{
+  "id": "nietzsche",
+  "name": "Friedrich Nietzsche",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Germany, 1844-1900",
+    "source": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+  },
+  "school": {
+    "text": "Existentialism (precursor) / critique of morality",
+    "source": "https://plato.stanford.edu/entries/nietzsche/"
+  },
+  "key_ideas": [
+    "God is dead",
+    "what does not kill me makes me stronger",
+    "amor fati (love your fate)",
+    "become who you are",
+    "the eternal recurrence",
+    "the will to power"
+  ],
+  "life_problem": {
+    "text": "Chronic illness (migraines, eye problems, stomach pain) forced him to resign his professorship at Basel at 34; his books sold poorly and he lived lonely and nomadic.",
+    "source": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche ; https://plato.stanford.edu/entries/nietzsche/"
+  },
+  "response": {
+    "text": "He turned suffering into his philosophy of saying yes to life, wrote his major works while wandering between Swiss and Italian boarding houses, until his mental collapse in 1889.",
+    "source": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche ; https://plato.stanford.edu/entries/nietzsche/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+    "https://plato.stanford.edu/entries/nietzsche/"
+  ],
+  "verified": false
+}

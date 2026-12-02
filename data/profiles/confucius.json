@@ -1,0 +1,35 @@
+{
+  "id": "confucius",
+  "name": "Confucius",
+  "tradition": "Chinese",
+  "has_texts": true,
+  "era": {
+    "text": "Spring and Autumn period, China, 551-479 BCE",
+    "source": "https://en.wikipedia.org/wiki/Confucius"
+  },
+  "school": {
+    "text": "Confucianism",
+    "source": "https://plato.stanford.edu/entries/confucius/"
+  },
+  "key_ideas": [
+    "ren (humaneness)",
+    "li (ritual propriety)",
+    "self-cultivation through learning",
+    "the junzi (exemplary person)",
+    "do not do to others what you would not want done to you",
+    "good government through virtue"
+  ],
+  "life_problem": {
+    "text": "He lived in a time of political disorder; he lost his father young, grew up poor, and his attempts to reform the state of Lu failed, so he left and wandered for years without finding a ruler to use his ideas.",
+    "source": "https://en.wikipedia.org/wiki/Confucius ; https://plato.stanford.edu/entries/confucius/"
+  },
+  "response": {
+    "text": "He devoted himself to teaching, accepting students regardless of wealth, and after returning to Lu worked on teaching and the classics; his disciples recorded his sayings in the Analects.",
+    "source": "https://en.wikipedia.org/wiki/Confucius ; https://plato.stanford.edu/entries/confucius/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Confucius",
+    "https://plato.stanford.edu/entries/confucius/"
+  ],
+  "verified": false
+}

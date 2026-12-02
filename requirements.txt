@@ -1,0 +1,9 @@
+numpy
+requests
+tqdm
+rank_bm25
+sentence-transformers
+faiss-cpu
+torch
+gradio
+anthropic

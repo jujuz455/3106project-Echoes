@@ -1,0 +1,33 @@
+{
+  "id": "camus",
+  "name": "Albert Camus",
+  "tradition": "Western",
+  "has_texts": false,
+  "era": {
+    "text": "French Algeria / France, 1913-1960",
+    "source": "https://en.wikipedia.org/wiki/Albert_Camus"
+  },
+  "school": {
+    "text": "Absurdism",
+    "source": "https://plato.stanford.edu/entries/camus/"
+  },
+  "key_ideas": [
+    "the absurd: our need for meaning meets a silent world",
+    "one must imagine Sisyphus happy",
+    "revolt, freedom and passion",
+    "in the depth of winter I found an invincible summer"
+  ],
+  "life_problem": {
+    "text": "He grew up very poor in Algiers with a deaf, nearly illiterate mother; at seventeen he got tuberculosis, which ended his football and academic hopes; later he lived through the war and the occupation.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Camus ; https://plato.stanford.edu/entries/camus/"
+  },
+  "response": {
+    "text": "He worked in the Resistance newspaper Combat and wrote The Myth of Sisyphus and The Stranger, arguing that we should live fully and rebel rather than despair.",
+    "source": "https://en.wikipedia.org/wiki/Albert_Camus ; https://plato.stanford.edu/entries/camus/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Albert_Camus",
+    "https://plato.stanford.edu/entries/camus/"
+  ],
+  "verified": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hume",
+  "name": "David Hume",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Scottish Enlightenment, 1711-1776",
+    "source": "https://en.wikipedia.org/wiki/David_Hume"
+  },
+  "school": {
+    "text": "Empiricism / skepticism",
+    "source": "https://plato.stanford.edu/entries/hume/"
+  },
+  "key_ideas": [
+    "reason is the slave of the passions",
+    "custom is the great guide of human life",
+    "we cannot rationally prove cause and effect",
+    "be a philosopher, but amidst all your philosophy, be still a man"
+  ],
+  "life_problem": {
+    "text": "As a young man he worked so intensely on philosophy that he had a breakdown ('disease of the learned'), and his first book, the Treatise, 'fell dead-born from the press'. He was also refused university posts for his skepticism.",
+    "source": "https://en.wikipedia.org/wiki/David_Hume ; https://plato.stanford.edu/entries/hume/"
+  },
+  "response": {
+    "text": "He recovered by adopting a more active, sociable life, rewrote his ideas in shorter, more readable Enquiries and essays, and became famous as an essayist and historian.",
+    "source": "https://en.wikipedia.org/wiki/David_Hume ; https://plato.stanford.edu/entries/hume/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/David_Hume",
+    "https://plato.stanford.edu/entries/hume/"
+  ],
+  "verified": false
+}

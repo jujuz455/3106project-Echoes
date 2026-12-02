@@ -1,0 +1,34 @@
+{
+  "id": "zhuangzi",
+  "name": "Zhuangzi",
+  "tradition": "Chinese",
+  "has_texts": true,
+  "era": {
+    "text": "Warring States period, China, c. 369-286 BCE",
+    "source": "https://en.wikipedia.org/wiki/Zhuangzi_(philosopher)"
+  },
+  "school": {
+    "text": "Daoism",
+    "source": "https://plato.stanford.edu/entries/zhuangzi/"
+  },
+  "key_ideas": [
+    "the butterfly dream: is life a dream?",
+    "the usefulness of the useless",
+    "free and easy wandering",
+    "all perspectives are relative",
+    "accept death as part of natural change"
+  ],
+  "life_problem": {
+    "text": "He lived in the violent Warring States period, when office in government could cost one's life; he was a minor official and lived in poverty.",
+    "source": "https://en.wikipedia.org/wiki/Zhuangzi_(philosopher) ; https://plato.stanford.edu/entries/zhuangzi/"
+  },
+  "response": {
+    "text": "He refused an offer to become chief minister of Chu (saying he would rather drag his tail in the mud like a live turtle), and when his wife died he drummed and sang, seeing death as a natural transformation.",
+    "source": "https://en.wikipedia.org/wiki/Zhuangzi_(philosopher) ; https://plato.stanford.edu/entries/zhuangzi/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zhuangzi_(philosopher)",
+    "https://plato.stanford.edu/entries/zhuangzi/"
+  ],
+  "verified": false
+}

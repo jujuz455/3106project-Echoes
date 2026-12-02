@@ -1,0 +1,33 @@
+{
+  "id": "boethius",
+  "name": "Boethius",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Ostrogothic Italy, c. 477-524 CE",
+    "source": "https://en.wikipedia.org/wiki/Boethius"
+  },
+  "school": {
+    "text": "Late Roman Neoplatonism / Stoic influence",
+    "source": "https://plato.stanford.edu/entries/boethius/"
+  },
+  "key_ideas": [
+    "Fortune's wheel turns; her gifts were never yours",
+    "true happiness cannot be taken away",
+    "the wicked are powerless and unhappy",
+    "providence and free will"
+  ],
+  "life_problem": {
+    "text": "A powerful Roman statesman, he was accused of treason, imprisoned by King Theodoric and later executed.",
+    "source": "https://en.wikipedia.org/wiki/Boethius ; https://plato.stanford.edu/entries/boethius/"
+  },
+  "response": {
+    "text": "While waiting for execution in prison he wrote The Consolation of Philosophy, a dialogue in which Lady Philosophy teaches him to accept the loss of fortune.",
+    "source": "https://en.wikipedia.org/wiki/Boethius ; https://plato.stanford.edu/entries/boethius/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Boethius",
+    "https://plato.stanford.edu/entries/boethius/"
+  ],
+  "verified": false
+}

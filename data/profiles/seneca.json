@@ -1,0 +1,34 @@
+{
+  "id": "seneca",
+  "name": "Seneca",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Roman Empire, c. 4 BCE-65 CE",
+    "source": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+  },
+  "school": {
+    "text": "Stoicism",
+    "source": "https://iep.utm.edu/seneca/"
+  },
+  "key_ideas": [
+    "life is long if you know how to use it",
+    "anger is a brief madness",
+    "we suffer more in imagination than in reality",
+    "fortune can take only what it gave",
+    "philosophy is practice, not words"
+  ],
+  "life_problem": {
+    "text": "He suffered from chronic illness, was exiled to Corsica for eight years under Claudius, and later as Nero's adviser was caught in court politics until Nero ordered him to kill himself.",
+    "source": "https://en.wikipedia.org/wiki/Seneca_the_Younger ; https://iep.utm.edu/seneca/"
+  },
+  "response": {
+    "text": "He used his exile and illness to write consolations and moral essays, tried to retire from court, and met his forced suicide calmly, comforting his friends.",
+    "source": "https://en.wikipedia.org/wiki/Seneca_the_Younger ; https://iep.utm.edu/seneca/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+    "https://iep.utm.edu/seneca/"
+  ],
+  "verified": false
+}

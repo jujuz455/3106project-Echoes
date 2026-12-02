@@ -1,0 +1,33 @@
+{
+  "id": "frankl",
+  "name": "Viktor Frankl",
+  "tradition": "Psychology",
+  "has_texts": false,
+  "era": {
+    "text": "Vienna, 1905-1997",
+    "source": "https://en.wikipedia.org/wiki/Viktor_Frankl"
+  },
+  "school": {
+    "text": "Logotherapy / existential psychology",
+    "source": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  "key_ideas": [
+    "the will to meaning",
+    "he who has a why to live can bear almost any how",
+    "the last human freedom is choosing one's attitude",
+    "meaning through work, love and suffering"
+  ],
+  "life_problem": {
+    "text": "During the Holocaust he was imprisoned in concentration camps including Auschwitz; his wife, parents and brother died in the camps.",
+    "source": "https://en.wikipedia.org/wiki/Viktor_Frankl ; https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  "response": {
+    "text": "He survived partly by holding onto meaning (seeing his wife again, rewriting his lost manuscript), and afterwards wrote Man's Search for Meaning and developed logotherapy.",
+    "source": "https://en.wikipedia.org/wiki/Viktor_Frankl ; https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Viktor_Frankl",
+    "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
+  ],
+  "verified": false
+}

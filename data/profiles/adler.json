@@ -1,0 +1,33 @@
+{
+  "id": "adler",
+  "name": "Alfred Adler",
+  "tradition": "Psychology",
+  "has_texts": false,
+  "era": {
+    "text": "Vienna, 1870-1937",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Adler"
+  },
+  "school": {
+    "text": "Individual psychology",
+    "source": "https://en.wikipedia.org/wiki/Individual_psychology"
+  },
+  "key_ideas": [
+    "the inferiority complex",
+    "striving for superiority / significance",
+    "social interest (Gemeinschaftsgefühl)",
+    "we are shaped by goals we set, not only by our past"
+  ],
+  "life_problem": {
+    "text": "As a child he was sickly (rickets) and nearly died of pneumonia; he felt overshadowed by his older brother.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Adler ; https://en.wikipedia.org/wiki/Individual_psychology"
+  },
+  "response": {
+    "text": "He became a doctor and built a psychology around how people compensate for feelings of inferiority, and after breaking with Freud founded his own school, focusing on community and education.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Adler ; https://en.wikipedia.org/wiki/Individual_psychology"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Alfred_Adler",
+    "https://en.wikipedia.org/wiki/Individual_psychology"
+  ],
+  "verified": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "maslow",
+  "name": "Abraham Maslow",
+  "tradition": "Psychology",
+  "has_texts": false,
+  "era": {
+    "text": "United States, 1908-1970",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Maslow"
+  },
+  "school": {
+    "text": "Humanistic psychology",
+    "source": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+  },
+  "key_ideas": [
+    "hierarchy of needs",
+    "self-actualization",
+    "peak experiences",
+    "studying healthy people, not only the sick"
+  ],
+  "life_problem": {
+    "text": "He grew up poor and lonely as a child of Jewish immigrants in Brooklyn, with a difficult relationship with his mother.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Maslow ; https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+  },
+  "response": {
+    "text": "He turned away from studying only pathology and studied what makes people healthy and fulfilled, developing the hierarchy of needs and self-actualization.",
+    "source": "https://en.wikipedia.org/wiki/Abraham_Maslow ; https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abraham_Maslow",
+    "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs"
+  ],
+  "verified": false
+}

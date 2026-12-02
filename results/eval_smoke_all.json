@@ -1,0 +1,4772 @@
+{
+ "bm25": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.23333333333333334,
+   "top5": 0.6666666666666666,
+   "mrr": 0.4198809523809523
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 7,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "pascal",
+     "aristotle",
+     "emerson"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 3,
+    "top5": [
+     "montaigne",
+     "emerson",
+     "pascal",
+     "nietzsche",
+     "william_james"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 3,
+    "top5": [
+     "lucretius",
+     "montaigne",
+     "schopenhauer",
+     "william_james",
+     "seneca"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 2,
+    "top5": [
+     "nietzsche",
+     "montaigne",
+     "seneca",
+     "william_james",
+     "socrates_plato"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 2,
+    "top5": [
+     "jung",
+     "epictetus",
+     "seneca",
+     "mill",
+     "socrates_plato"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 1,
+    "top5": [
+     "nietzsche",
+     "montaigne",
+     "boethius",
+     "spinoza",
+     "seneca"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 7,
+    "top5": [
+     "nietzsche",
+     "epictetus",
+     "spinoza",
+     "william_james",
+     "seneca"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 4,
+    "top5": [
+     "jung",
+     "schopenhauer",
+     "william_james",
+     "mill",
+     "zhuangzi"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "freud",
+     "socrates_plato",
+     "aristotle",
+     "schopenhauer"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "william_james",
+     "pascal",
+     "kierkegaard"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "seneca",
+     "pascal",
+     "william_james"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 16,
+    "top5": [
+     "aristotle",
+     "seneca",
+     "montaigne",
+     "william_james",
+     "rousseau"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 7,
+    "top5": [
+     "seneca",
+     "william_james",
+     "schopenhauer",
+     "montaigne",
+     "epictetus"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 4,
+    "top5": [
+     "kierkegaard",
+     "zhuangzi",
+     "nietzsche",
+     "confucius",
+     "schopenhauer"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 6,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "emerson",
+     "kierkegaard",
+     "pascal"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 7,
+    "top5": [
+     "jung",
+     "kierkegaard",
+     "montaigne",
+     "william_james",
+     "nietzsche"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 4,
+    "top5": [
+     "socrates_plato",
+     "jung",
+     "kierkegaard",
+     "montaigne",
+     "freud"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "mill",
+     "william_james",
+     "spinoza",
+     "epictetus"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 5,
+    "top5": [
+     "mill",
+     "jung",
+     "aristotle",
+     "seneca",
+     "spinoza"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "hume",
+     "rousseau",
+     "mill"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 6,
+    "top5": [
+     "nietzsche",
+     "seneca",
+     "spinoza",
+     "epictetus",
+     "kierkegaard"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "nietzsche",
+     "seneca",
+     "socrates_plato",
+     "william_james",
+     "freud"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 3,
+    "top5": [
+     "socrates_plato",
+     "pascal",
+     "william_james",
+     "montaigne",
+     "spinoza"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "lucretius",
+     "seneca",
+     "emerson",
+     "freud",
+     "zhuangzi"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 6,
+    "top5": [
+     "jung",
+     "epictetus",
+     "boethius",
+     "william_james",
+     "montaigne"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "socrates_plato",
+     "william_james",
+     "nietzsche",
+     "schopenhauer",
+     "kierkegaard"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 5,
+    "top5": [
+     "epicurus",
+     "schopenhauer",
+     "seneca",
+     "socrates_plato",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 16,
+    "top5": [
+     "william_james",
+     "nietzsche",
+     "socrates_plato",
+     "seneca",
+     "rousseau"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": null,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "nietzsche",
+     "jung",
+     "rousseau"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 2,
+    "top5": [
+     "freud",
+     "nietzsche",
+     "jung",
+     "kierkegaard",
+     "lucretius"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "dense": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.36666666666666664,
+   "top5": 0.7666666666666667,
+   "mrr": 0.5486507936507937
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "boethius",
+     "william_james",
+     "nietzsche",
+     "mill"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 6,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "nietzsche",
+     "seneca",
+     "william_james"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 2,
+    "top5": [
+     "aristotle",
+     "schopenhauer",
+     "spinoza",
+     "montaigne",
+     "augustine"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "epictetus",
+     "freud",
+     "seneca",
+     "william_james"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 2,
+    "top5": [
+     "augustine",
+     "epictetus",
+     "spinoza",
+     "montaigne",
+     "seneca"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 5,
+    "top5": [
+     "montaigne",
+     "epictetus",
+     "william_james",
+     "kant",
+     "nietzsche"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 12,
+    "top5": [
+     "william_james",
+     "freud",
+     "jung",
+     "schopenhauer",
+     "nietzsche"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 4,
+    "top5": [
+     "freud",
+     "william_james",
+     "schopenhauer",
+     "mill",
+     "epictetus"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "william_james",
+     "spinoza",
+     "montaigne"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "freud",
+     "mill",
+     "spinoza",
+     "epictetus"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "zhuangzi",
+     "nietzsche",
+     "spinoza"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 1,
+    "top5": [
+     "zhuangzi",
+     "william_james",
+     "emerson",
+     "nietzsche",
+     "montaigne"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 14,
+    "top5": [
+     "epictetus",
+     "william_james",
+     "seneca",
+     "mill",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 14,
+    "top5": [
+     "seneca",
+     "epictetus",
+     "schopenhauer",
+     "mill",
+     "montaigne"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "mill",
+     "hume",
+     "kant",
+     "william_james"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 2,
+    "top5": [
+     "freud",
+     "seneca",
+     "schopenhauer",
+     "jung",
+     "william_james"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 3,
+    "top5": [
+     "jung",
+     "mill",
+     "montaigne",
+     "william_james",
+     "kierkegaard"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "hume",
+     "mill",
+     "freud",
+     "aristotle"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 2,
+    "top5": [
+     "jung",
+     "spinoza",
+     "william_james",
+     "freud",
+     "mill"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "rousseau",
+     "mill",
+     "spinoza"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 2,
+    "top5": [
+     "epictetus",
+     "mill",
+     "spinoza",
+     "nietzsche",
+     "seneca"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "emerson",
+     "boethius",
+     "epictetus"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "pascal",
+     "hume",
+     "freud",
+     "emerson"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "marcus_aurelius",
+     "augustine",
+     "mill"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 4,
+    "top5": [
+     "william_james",
+     "jung",
+     "seneca",
+     "schopenhauer",
+     "freud"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "nietzsche",
+     "socrates_plato",
+     "mill",
+     "aristotle"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 1,
+    "top5": [
+     "marcus_aurelius",
+     "william_james",
+     "zhuangzi",
+     "schopenhauer",
+     "lucretius"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 10,
+    "top5": [
+     "montaigne",
+     "seneca",
+     "william_james",
+     "nietzsche",
+     "socrates_plato"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": null,
+    "top5": [
+     "montaigne",
+     "seneca",
+     "epictetus",
+     "pascal",
+     "emerson"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 10,
+    "top5": [
+     "william_james",
+     "laozi",
+     "spinoza",
+     "zhuangzi",
+     "jung"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "hybrid": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.4,
+   "top5": 0.7666666666666667,
+   "mrr": 0.551058201058201
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 5,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "zhuangzi",
+     "montaigne",
+     "boethius"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "nietzsche",
+     "pascal",
+     "emerson"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "emerson",
+     "schopenhauer",
+     "augustine"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 3,
+    "top5": [
+     "laozi",
+     "seneca",
+     "montaigne",
+     "nietzsche",
+     "epictetus"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "schopenhauer",
+     "pascal",
+     "augustine"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 1,
+    "top5": [
+     "nietzsche",
+     "schopenhauer",
+     "montaigne",
+     "william_james",
+     "epictetus"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 10,
+    "top5": [
+     "epictetus",
+     "nietzsche",
+     "freud",
+     "william_james",
+     "spinoza"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "schopenhauer",
+     "william_james",
+     "boethius",
+     "freud"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "montaigne",
+     "freud",
+     "william_james"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "william_james",
+     "pascal",
+     "seneca"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "seneca",
+     "pascal",
+     "nietzsche"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 7,
+    "top5": [
+     "montaigne",
+     "william_james",
+     "seneca",
+     "boethius",
+     "aristotle"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 12,
+    "top5": [
+     "epictetus",
+     "montaigne",
+     "marcus_aurelius",
+     "aristotle",
+     "socrates_plato"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 9,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "seneca",
+     "zhuangzi",
+     "kierkegaard"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "emerson",
+     "william_james",
+     "aristotle",
+     "mill"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 5,
+    "top5": [
+     "jung",
+     "nietzsche",
+     "schopenhauer",
+     "freud",
+     "seneca"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 3,
+    "top5": [
+     "jung",
+     "william_james",
+     "montaigne",
+     "mill",
+     "socrates_plato"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "hume",
+     "spinoza",
+     "william_james",
+     "freud"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "augustine",
+     "spinoza",
+     "nietzsche",
+     "seneca"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "freud",
+     "rousseau",
+     "pascal",
+     "montaigne"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 2,
+    "top5": [
+     "epictetus",
+     "mill",
+     "nietzsche",
+     "spinoza",
+     "seneca"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "nietzsche",
+     "william_james",
+     "socrates_plato"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "pascal",
+     "socrates_plato",
+     "spinoza",
+     "montaigne"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "schopenhauer",
+     "lucretius",
+     "epicurus",
+     "augustine"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 2,
+    "top5": [
+     "william_james",
+     "schopenhauer",
+     "seneca",
+     "jung",
+     "epictetus"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "socrates_plato",
+     "montaigne",
+     "hume",
+     "seneca",
+     "nietzsche"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "spinoza",
+     "marcus_aurelius",
+     "socrates_plato",
+     "william_james"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 6,
+    "top5": [
+     "william_james",
+     "aristotle",
+     "seneca",
+     "socrates_plato",
+     "montaigne"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": null,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "nietzsche",
+     "schopenhauer",
+     "epictetus"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 9,
+    "top5": [
+     "william_james",
+     "laozi",
+     "mill",
+     "seneca",
+     "freud"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "hybrid+rerank": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.43333333333333335,
+   "top5": 0.7666666666666667,
+   "mrr": 0.592473544973545
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "pascal",
+     "montaigne",
+     "schopenhauer",
+     "william_james"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 4,
+    "top5": [
+     "montaigne",
+     "nietzsche",
+     "schopenhauer",
+     "pascal",
+     "epictetus"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "boethius",
+     "schopenhauer",
+     "pascal"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "epictetus",
+     "william_james",
+     "laozi"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 1,
+    "top5": [
+     "epictetus",
+     "emerson",
+     "augustine",
+     "aristotle",
+     "seneca"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 1,
+    "top5": [
+     "nietzsche",
+     "epictetus",
+     "schopenhauer",
+     "confucius",
+     "seneca"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 12,
+    "top5": [
+     "freud",
+     "nietzsche",
+     "epictetus",
+     "william_james",
+     "seneca"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "william_james",
+     "schopenhauer",
+     "jung",
+     "freud"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "aristotle",
+     "socrates_plato",
+     "schopenhauer"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "emerson",
+     "mill",
+     "spinoza"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "seneca",
+     "pascal",
+     "zhuangzi"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 10,
+    "top5": [
+     "seneca",
+     "william_james",
+     "montaigne",
+     "aristotle",
+     "lucretius"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 14,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "socrates_plato",
+     "epictetus",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 9,
+    "top5": [
+     "seneca",
+     "socrates_plato",
+     "pascal",
+     "schopenhauer",
+     "kierkegaard"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "socrates_plato",
+     "kant",
+     "mill"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 2,
+    "top5": [
+     "jung",
+     "seneca",
+     "william_james",
+     "montaigne",
+     "mill"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "montaigne",
+     "william_james",
+     "jung",
+     "pascal"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "spinoza",
+     "william_james",
+     "freud",
+     "hume"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 3,
+    "top5": [
+     "william_james",
+     "nietzsche",
+     "freud",
+     "mill",
+     "socrates_plato"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 5,
+    "top5": [
+     "schopenhauer",
+     "hume",
+     "freud",
+     "montaigne",
+     "rousseau"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "rousseau",
+     "buddha",
+     "seneca"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "socrates_plato",
+     "nietzsche",
+     "montaigne",
+     "william_james"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "pascal",
+     "seneca",
+     "kierkegaard",
+     "schopenhauer"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "lucretius",
+     "seneca",
+     "augustine",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "montaigne",
+     "epictetus",
+     "jung"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "socrates_plato",
+     "nietzsche",
+     "montaigne",
+     "william_james",
+     "mill"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "marcus_aurelius",
+     "schopenhauer",
+     "william_james",
+     "lucretius"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 6,
+    "top5": [
+     "socrates_plato",
+     "montaigne",
+     "seneca",
+     "william_james",
+     "aristotle"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": null,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "socrates_plato",
+     "marcus_aurelius",
+     "william_james"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 8,
+    "top5": [
+     "william_james",
+     "epicurus",
+     "emerson",
+     "zhuangzi",
+     "lucretius"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "hybrid+rerank+prof": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.5,
+   "top5": 0.8333333333333334,
+   "mrr": 0.6452127175656588
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "schopenhauer",
+     "pascal",
+     "montaigne",
+     "william_james"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 2,
+    "top5": [
+     "montaigne",
+     "pascal",
+     "nietzsche",
+     "schopenhauer",
+     "epictetus"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "schopenhauer",
+     "boethius",
+     "emerson"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "william_james",
+     "epictetus",
+     "freud"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 1,
+    "top5": [
+     "epictetus",
+     "augustine",
+     "emerson",
+     "kierkegaard",
+     "seneca"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 1,
+    "top5": [
+     "nietzsche",
+     "epictetus",
+     "schopenhauer",
+     "montaigne",
+     "confucius"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 10,
+    "top5": [
+     "william_james",
+     "freud",
+     "epictetus",
+     "nietzsche",
+     "montaigne"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "william_james",
+     "schopenhauer",
+     "jung",
+     "freud"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "aristotle",
+     "schopenhauer",
+     "socrates_plato"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "kierkegaard",
+     "mill",
+     "emerson"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "seneca",
+     "zhuangzi",
+     "pascal"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 7,
+    "top5": [
+     "seneca",
+     "william_james",
+     "montaigne",
+     "lucretius",
+     "aristotle"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 13,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "epictetus",
+     "socrates_plato",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 9,
+    "top5": [
+     "seneca",
+     "socrates_plato",
+     "pascal",
+     "schopenhauer",
+     "kierkegaard"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "kant",
+     "schopenhauer",
+     "socrates_plato",
+     "william_james"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 3,
+    "top5": [
+     "jung",
+     "william_james",
+     "seneca",
+     "montaigne",
+     "nietzsche"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 3,
+    "top5": [
+     "mill",
+     "william_james",
+     "montaigne",
+     "jung",
+     "kierkegaard"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "spinoza",
+     "william_james",
+     "hume",
+     "pascal"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "william_james",
+     "nietzsche",
+     "mill",
+     "spinoza"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "hume",
+     "freud",
+     "rousseau",
+     "montaigne"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "rousseau",
+     "buddha",
+     "seneca"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "nietzsche",
+     "socrates_plato",
+     "william_james",
+     "boethius"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "pascal",
+     "kierkegaard",
+     "schopenhauer",
+     "seneca"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "lucretius",
+     "augustine",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "montaigne",
+     "jung",
+     "epictetus"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "socrates_plato",
+     "nietzsche",
+     "william_james",
+     "mill"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "marcus_aurelius",
+     "schopenhauer",
+     "william_james",
+     "lucretius"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 5,
+    "top5": [
+     "seneca",
+     "william_james",
+     "socrates_plato",
+     "montaigne",
+     "epictetus"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": 17,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "william_james",
+     "marcus_aurelius",
+     "nietzsche"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 4,
+    "top5": [
+     "william_james",
+     "epicurus",
+     "zhuangzi",
+     "nietzsche",
+     "lucretius"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "full (+rewrite)": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.5333333333333333,
+   "top5": 0.8666666666666667,
+   "mrr": 0.6463888888888888
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "william_james",
+     "seneca",
+     "boethius"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 5,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "marcus_aurelius",
+     "buddha",
+     "pascal"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "boethius",
+     "mill",
+     "freud"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "seneca",
+     "epicurus",
+     "epictetus",
+     "freud"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 1,
+    "top5": [
+     "epictetus",
+     "augustine",
+     "schopenhauer",
+     "spinoza",
+     "aristotle"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 3,
+    "top5": [
+     "mill",
+     "epictetus",
+     "emerson",
+     "schopenhauer",
+     "nietzsche"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 10,
+    "top5": [
+     "epictetus",
+     "william_james",
+     "freud",
+     "nietzsche",
+     "montaigne"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "schopenhauer",
+     "william_james",
+     "freud",
+     "seneca"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "spinoza",
+     "buddha",
+     "william_james"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "mill",
+     "spinoza",
+     "pascal"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "augustine",
+     "pascal",
+     "william_james"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 8,
+    "top5": [
+     "william_james",
+     "montaigne",
+     "seneca",
+     "rousseau",
+     "lucretius"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 4,
+    "top5": [
+     "seneca",
+     "marcus_aurelius",
+     "epictetus",
+     "laozi",
+     "montaigne"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 6,
+    "top5": [
+     "seneca",
+     "socrates_plato",
+     "schopenhauer",
+     "aristotle",
+     "william_james"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "kant",
+     "mill",
+     "emerson",
+     "schopenhauer"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 4,
+    "top5": [
+     "montaigne",
+     "nietzsche",
+     "schopenhauer",
+     "epictetus",
+     "kierkegaard"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "william_james",
+     "jung",
+     "mill",
+     "emerson"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "william_james",
+     "hume",
+     "mill",
+     "seneca"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "freud",
+     "william_james",
+     "schopenhauer"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "hume",
+     "rousseau",
+     "mill"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "epicurus",
+     "spinoza",
+     "nietzsche"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "mill",
+     "montaigne",
+     "william_james",
+     "emerson"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "mill",
+     "nietzsche",
+     "pascal",
+     "hume"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "lucretius",
+     "augustine",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "seneca",
+     "jung",
+     "pascal"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "nietzsche",
+     "aristotle",
+     "rousseau",
+     "socrates_plato"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "marcus_aurelius",
+     "lucretius",
+     "seneca",
+     "pascal"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 5,
+    "top5": [
+     "montaigne",
+     "schopenhauer",
+     "socrates_plato",
+     "seneca",
+     "epictetus"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": 15,
+    "top5": [
+     "mill",
+     "seneca",
+     "montaigne",
+     "schopenhauer",
+     "william_james"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 5,
+    "top5": [
+     "william_james",
+     "spinoza",
+     "aristotle",
+     "epicurus",
+     "nietzsche"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "full - rerank": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.3333333333333333,
+   "top5": 0.9333333333333333,
+   "mrr": 0.577516339869281
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "boethius",
+     "seneca",
+     "william_james",
+     "montaigne"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "pascal",
+     "freud",
+     "augustine"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "schopenhauer",
+     "freud",
+     "pascal",
+     "boethius"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 1,
+    "top5": [
+     "epicurus",
+     "montaigne",
+     "epictetus",
+     "schopenhauer",
+     "zhuangzi"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 3,
+    "top5": [
+     "augustine",
+     "schopenhauer",
+     "seneca",
+     "pascal",
+     "montaigne"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 1,
+    "top5": [
+     "emerson",
+     "nietzsche",
+     "mill",
+     "zhuangzi",
+     "schopenhauer"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 10,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "epictetus",
+     "william_james",
+     "freud"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "hume",
+     "william_james",
+     "mill",
+     "freud"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "william_james",
+     "aristotle",
+     "mill",
+     "buddha"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "hume",
+     "freud",
+     "mill"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "augustine",
+     "pascal",
+     "william_james"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 4,
+    "top5": [
+     "marcus_aurelius",
+     "rousseau",
+     "nietzsche",
+     "epicurus",
+     "boethius"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 3,
+    "top5": [
+     "marcus_aurelius",
+     "epictetus",
+     "zhuangzi",
+     "aristotle",
+     "laozi"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 2,
+    "top5": [
+     "aristotle",
+     "kant",
+     "seneca",
+     "hume",
+     "william_james"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "aristotle",
+     "hume",
+     "nietzsche",
+     "confucius"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "emerson",
+     "epictetus",
+     "nietzsche",
+     "freud"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 2,
+    "top5": [
+     "william_james",
+     "montaigne",
+     "jung",
+     "mill",
+     "schopenhauer"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "william_james",
+     "hume",
+     "mill"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "hume",
+     "freud",
+     "schopenhauer"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 2,
+    "top5": [
+     "aristotle",
+     "rousseau",
+     "mill",
+     "schopenhauer",
+     "hume"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "epicurus",
+     "marcus_aurelius",
+     "spinoza"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 4,
+    "top5": [
+     "montaigne",
+     "augustine",
+     "mill",
+     "seneca",
+     "nietzsche"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "hume",
+     "schopenhauer",
+     "nietzsche",
+     "emerson"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "epicurus",
+     "lucretius",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "schopenhauer",
+     "jung",
+     "william_james",
+     "pascal"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "aristotle",
+     "socrates_plato",
+     "nietzsche",
+     "zhuangzi"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 3,
+    "top5": [
+     "nietzsche",
+     "schopenhauer",
+     "marcus_aurelius",
+     "pascal",
+     "emerson"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 2,
+    "top5": [
+     "aristotle",
+     "epictetus",
+     "seneca",
+     "william_james",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": 17,
+    "top5": [
+     "nietzsche",
+     "aristotle",
+     "mill",
+     "emerson",
+     "schopenhauer"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 4,
+    "top5": [
+     "spinoza",
+     "schopenhauer",
+     "marcus_aurelius",
+     "nietzsche",
+     "william_james"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "full - profiles": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.4666666666666667,
+   "top5": 0.7666666666666667,
+   "mrr": 0.5905952380952382
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 4,
+    "top5": [
+     "montaigne",
+     "schopenhauer",
+     "william_james",
+     "seneca",
+     "boethius"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 7,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "marcus_aurelius",
+     "buddha",
+     "nietzsche"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "boethius",
+     "mill",
+     "freud"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "seneca",
+     "epictetus",
+     "epicurus",
+     "freud"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 1,
+    "top5": [
+     "epictetus",
+     "augustine",
+     "aristotle",
+     "spinoza",
+     "pascal"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 4,
+    "top5": [
+     "epictetus",
+     "mill",
+     "schopenhauer",
+     "emerson",
+     "nietzsche"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": null,
+    "top5": [
+     "epictetus",
+     "william_james",
+     "freud",
+     "nietzsche",
+     "montaigne"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "schopenhauer",
+     "freud",
+     "william_james",
+     "boethius"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "spinoza",
+     "william_james",
+     "buddha"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "mill",
+     "spinoza",
+     "pascal"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "pascal",
+     "william_james",
+     "augustine"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 8,
+    "top5": [
+     "william_james",
+     "montaigne",
+     "seneca",
+     "aristotle",
+     "lucretius"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 5,
+    "top5": [
+     "seneca",
+     "marcus_aurelius",
+     "epictetus",
+     "montaigne",
+     "laozi"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 8,
+    "top5": [
+     "seneca",
+     "socrates_plato",
+     "schopenhauer",
+     "aristotle",
+     "william_james"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "kant",
+     "mill",
+     "emerson",
+     "schopenhauer"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 4,
+    "top5": [
+     "montaigne",
+     "schopenhauer",
+     "nietzsche",
+     "epictetus",
+     "zhuangzi"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "william_james",
+     "jung",
+     "mill",
+     "emerson"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 2,
+    "top5": [
+     "william_james",
+     "spinoza",
+     "hume",
+     "mill",
+     "seneca"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "freud",
+     "william_james",
+     "schopenhauer"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "hume",
+     "aristotle",
+     "rousseau",
+     "mill"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "epicurus",
+     "spinoza",
+     "nietzsche"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "mill",
+     "montaigne",
+     "william_james",
+     "emerson"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "mill",
+     "nietzsche",
+     "pascal",
+     "hume"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "lucretius",
+     "seneca",
+     "augustine",
+     "marcus_aurelius"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "seneca",
+     "jung",
+     "kierkegaard"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 2,
+    "top5": [
+     "nietzsche",
+     "montaigne",
+     "aristotle",
+     "rousseau",
+     "socrates_plato"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "marcus_aurelius",
+     "lucretius",
+     "spinoza",
+     "seneca"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 6,
+    "top5": [
+     "montaigne",
+     "socrates_plato",
+     "schopenhauer",
+     "seneca",
+     "aristotle"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": null,
+    "top5": [
+     "mill",
+     "seneca",
+     "montaigne",
+     "william_james",
+     "schopenhauer"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 8,
+    "top5": [
+     "william_james",
+     "spinoza",
+     "laozi",
+     "epicurus",
+     "aristotle"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "full, bm25 only": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.36666666666666664,
+   "top5": 0.7666666666666667,
+   "mrr": 0.5594378306878306
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "montaigne",
+     "seneca",
+     "boethius",
+     "nietzsche"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 10,
+    "top5": [
+     "schopenhauer",
+     "emerson",
+     "augustine",
+     "montaigne",
+     "nietzsche"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "boethius",
+     "william_james",
+     "mill"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "epicurus",
+     "epictetus",
+     "zhuangzi",
+     "kierkegaard"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 4,
+    "top5": [
+     "augustine",
+     "schopenhauer",
+     "pascal",
+     "epictetus",
+     "mill"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 2,
+    "top5": [
+     "mill",
+     "emerson",
+     "montaigne",
+     "william_james",
+     "schopenhauer"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 9,
+    "top5": [
+     "epictetus",
+     "william_james",
+     "freud",
+     "nietzsche",
+     "spinoza"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "schopenhauer",
+     "jung",
+     "william_james",
+     "hume"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "buddha",
+     "william_james",
+     "pascal"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "boethius",
+     "mill",
+     "nietzsche"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "augustine",
+     "pascal",
+     "william_james"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 4,
+    "top5": [
+     "rousseau",
+     "aristotle",
+     "epictetus",
+     "epicurus",
+     "seneca"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 6,
+    "top5": [
+     "seneca",
+     "marcus_aurelius",
+     "epictetus",
+     "montaigne",
+     "schopenhauer"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 6,
+    "top5": [
+     "socrates_plato",
+     "seneca",
+     "schopenhauer",
+     "aristotle",
+     "william_james"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "mill",
+     "hume",
+     "schopenhauer",
+     "nietzsche"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 6,
+    "top5": [
+     "jung",
+     "montaigne",
+     "zhuangzi",
+     "schopenhauer",
+     "kierkegaard"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "montaigne",
+     "augustine",
+     "mill"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 2,
+    "top5": [
+     "william_james",
+     "spinoza",
+     "hume",
+     "seneca",
+     "freud"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "augustine",
+     "montaigne",
+     "epictetus"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 2,
+    "top5": [
+     "aristotle",
+     "rousseau",
+     "hume",
+     "montaigne",
+     "mill"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 2,
+    "top5": [
+     "epictetus",
+     "mill",
+     "marcus_aurelius",
+     "epicurus",
+     "montaigne"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 7,
+    "top5": [
+     "mill",
+     "william_james",
+     "montaigne",
+     "rousseau",
+     "augustine"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "mill",
+     "hume",
+     "nietzsche",
+     "schopenhauer"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "lucretius",
+     "augustine",
+     "kierkegaard"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "jung",
+     "william_james",
+     "kierkegaard"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "rousseau",
+     "aristotle",
+     "pascal",
+     "hume"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "marcus_aurelius",
+     "seneca",
+     "epicurus",
+     "nietzsche"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 5,
+    "top5": [
+     "montaigne",
+     "socrates_plato",
+     "william_james",
+     "nietzsche",
+     "epictetus"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": 16,
+    "top5": [
+     "william_james",
+     "boethius",
+     "hume",
+     "mill",
+     "schopenhauer"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 2,
+    "top5": [
+     "augustine",
+     "nietzsche",
+     "kierkegaard",
+     "emerson",
+     "zhuangzi"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ },
+ "full, dense only": {
+  "metrics": {
+   "n": 30,
+   "top1": 0.4666666666666667,
+   "top5": 0.7333333333333333,
+   "mrr": 0.6063227513227515
+  },
+  "rows": [
+   {
+    "id": "s01",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "pascal",
+     "william_james",
+     "seneca",
+     "mill"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "boethius"
+    ]
+   },
+   {
+    "id": "s02",
+    "rank": 6,
+    "top5": [
+     "montaigne",
+     "schopenhauer",
+     "seneca",
+     "nietzsche",
+     "epictetus"
+    ],
+    "gold": [
+     "pascal"
+    ]
+   },
+   {
+    "id": "s03",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "seneca",
+     "freud",
+     "mill"
+    ],
+    "gold": [
+     "epicurus",
+     "thoreau",
+     "buddha",
+     "schopenhauer",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s04",
+    "rank": 2,
+    "top5": [
+     "seneca",
+     "montaigne",
+     "epictetus",
+     "william_james",
+     "epicurus"
+    ],
+    "gold": [
+     "epicurus",
+     "lucretius",
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s05",
+    "rank": 2,
+    "top5": [
+     "augustine",
+     "epictetus",
+     "schopenhauer",
+     "spinoza",
+     "seneca"
+    ],
+    "gold": [
+     "epictetus",
+     "marcus_aurelius",
+     "seneca",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s06",
+    "rank": 2,
+    "top5": [
+     "epictetus",
+     "emerson",
+     "seneca",
+     "zhuangzi",
+     "schopenhauer"
+    ],
+    "gold": [
+     "emerson",
+     "nietzsche",
+     "kierkegaard"
+    ]
+   },
+   {
+    "id": "s07",
+    "rank": 7,
+    "top5": [
+     "william_james",
+     "epictetus",
+     "schopenhauer",
+     "freud",
+     "spinoza"
+    ],
+    "gold": [
+     "kierkegaard",
+     "sartre"
+    ]
+   },
+   {
+    "id": "s08",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "freud",
+     "william_james",
+     "mill",
+     "seneca"
+    ],
+    "gold": [
+     "mill",
+     "frankl"
+    ]
+   },
+   {
+    "id": "s09",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "aristotle",
+     "spinoza",
+     "freud",
+     "mill"
+    ],
+    "gold": [
+     "buddha",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s10",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "montaigne",
+     "mill",
+     "william_james"
+    ],
+    "gold": [
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s11",
+    "rank": 1,
+    "top5": [
+     "freud",
+     "jung",
+     "nietzsche",
+     "augustine",
+     "rogers"
+    ],
+    "gold": [
+     "freud",
+     "jung"
+    ]
+   },
+   {
+    "id": "s12",
+    "rank": 7,
+    "top5": [
+     "william_james",
+     "montaigne",
+     "lucretius",
+     "seneca",
+     "rousseau"
+    ],
+    "gold": [
+     "thoreau",
+     "epicurus",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s13",
+    "rank": 9,
+    "top5": [
+     "marcus_aurelius",
+     "montaigne",
+     "seneca",
+     "epictetus",
+     "mill"
+    ],
+    "gold": [
+     "laozi",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s14",
+    "rank": 7,
+    "top5": [
+     "seneca",
+     "schopenhauer",
+     "mill",
+     "aristotle",
+     "william_james"
+    ],
+    "gold": [
+     "confucius",
+     "kant"
+    ]
+   },
+   {
+    "id": "s15",
+    "rank": 1,
+    "top5": [
+     "aristotle",
+     "kant",
+     "mill",
+     "epictetus",
+     "hume"
+    ],
+    "gold": [
+     "aristotle",
+     "confucius",
+     "william_james"
+    ]
+   },
+   {
+    "id": "s16",
+    "rank": 6,
+    "top5": [
+     "william_james",
+     "nietzsche",
+     "schopenhauer",
+     "freud",
+     "augustine"
+    ],
+    "gold": [
+     "boethius",
+     "epictetus",
+     "seneca"
+    ]
+   },
+   {
+    "id": "s17",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "william_james",
+     "jung",
+     "mill",
+     "emerson"
+    ],
+    "gold": [
+     "montaigne",
+     "augustine",
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s18",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "nietzsche",
+     "mill",
+     "seneca",
+     "hume"
+    ],
+    "gold": [
+     "hume",
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s19",
+    "rank": 1,
+    "top5": [
+     "spinoza",
+     "seneca",
+     "freud",
+     "william_james",
+     "augustine"
+    ],
+    "gold": [
+     "spinoza",
+     "freud"
+    ]
+   },
+   {
+    "id": "s20",
+    "rank": 3,
+    "top5": [
+     "schopenhauer",
+     "aristotle",
+     "rousseau",
+     "seneca",
+     "hume"
+    ],
+    "gold": [
+     "rousseau"
+    ]
+   },
+   {
+    "id": "s21",
+    "rank": 1,
+    "top5": [
+     "mill",
+     "epictetus",
+     "epicurus",
+     "spinoza",
+     "nietzsche"
+    ],
+    "gold": [
+     "mill"
+    ]
+   },
+   {
+    "id": "s22",
+    "rank": 1,
+    "top5": [
+     "seneca",
+     "nietzsche",
+     "montaigne",
+     "laozi",
+     "emerson"
+    ],
+    "gold": [
+     "nietzsche",
+     "seneca",
+     "marcus_aurelius"
+    ]
+   },
+   {
+    "id": "s23",
+    "rank": 1,
+    "top5": [
+     "william_james",
+     "pascal",
+     "nietzsche",
+     "hume",
+     "emerson"
+    ],
+    "gold": [
+     "william_james"
+    ]
+   },
+   {
+    "id": "s24",
+    "rank": 2,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "augustine",
+     "marcus_aurelius",
+     "pascal"
+    ],
+    "gold": [
+     "seneca",
+     "marcus_aurelius",
+     "thoreau"
+    ]
+   },
+   {
+    "id": "s25",
+    "rank": 1,
+    "top5": [
+     "schopenhauer",
+     "william_james",
+     "seneca",
+     "jung",
+     "montaigne"
+    ],
+    "gold": [
+     "augustine",
+     "pascal",
+     "schopenhauer",
+     "buddha"
+    ]
+   },
+   {
+    "id": "s26",
+    "rank": 1,
+    "top5": [
+     "montaigne",
+     "nietzsche",
+     "socrates_plato",
+     "freud",
+     "seneca"
+    ],
+    "gold": [
+     "socrates_plato",
+     "montaigne"
+    ]
+   },
+   {
+    "id": "s27",
+    "rank": 1,
+    "top5": [
+     "marcus_aurelius",
+     "lucretius",
+     "augustine",
+     "pascal",
+     "spinoza"
+    ],
+    "gold": [
+     "buddha",
+     "marcus_aurelius",
+     "zhuangzi"
+    ]
+   },
+   {
+    "id": "s28",
+    "rank": 4,
+    "top5": [
+     "schopenhauer",
+     "seneca",
+     "montaigne",
+     "epictetus",
+     "william_james"
+    ],
+    "gold": [
+     "frankl",
+     "epictetus"
+    ]
+   },
+   {
+    "id": "s29",
+    "rank": 15,
+    "top5": [
+     "mill",
+     "pascal",
+     "montaigne",
+     "seneca",
+     "emerson"
+    ],
+    "gold": [
+     "adler"
+    ]
+   },
+   {
+    "id": "s30",
+    "rank": 6,
+    "top5": [
+     "william_james",
+     "epicurus",
+     "mill",
+     "spinoza",
+     "aristotle"
+    ],
+    "gold": [
+     "camus",
+     "nietzsche",
+     "sartre"
+    ]
+   }
+  ]
+ }
+}

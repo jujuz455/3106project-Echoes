@@ -1,0 +1,34 @@
+{
+  "id": "rousseau",
+  "name": "Jean-Jacques Rousseau",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Enlightenment, 1712-1778",
+    "source": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+  },
+  "school": {
+    "text": "Enlightenment / Romanticism",
+    "source": "https://plato.stanford.edu/entries/rousseau/"
+  },
+  "key_ideas": [
+    "man is born free, and everywhere he is in chains",
+    "society corrupts natural goodness",
+    "amour-propre (comparison with others)",
+    "the general will",
+    "inequality comes from property and society"
+  ],
+  "life_problem": {
+    "text": "He grew up without a mother, left home at sixteen with no money, and felt like an outsider in Parisian high society; later his books were banned and he had to flee France.",
+    "source": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau ; https://plato.stanford.edu/entries/rousseau/"
+  },
+  "response": {
+    "text": "He criticised the society he felt alienated from in his discourses and in The Social Contract, and later turned inward to write his Confessions and solitary reveries.",
+    "source": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau ; https://plato.stanford.edu/entries/rousseau/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+    "https://plato.stanford.edu/entries/rousseau/"
+  ],
+  "verified": false
+}

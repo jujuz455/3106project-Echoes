@@ -1,0 +1,30 @@
+{"id": "s01", "query": "No matter how hard I try, the outcome is mostly luck.", "gold": ["epictetus", "marcus_aurelius", "seneca", "boethius"], "source": "smoke"}
+{"id": "s02", "query": "I keep scrolling my phone because I can't stand being alone with my thoughts.", "gold": ["pascal"], "source": "smoke"}
+{"id": "s03", "query": "The more stuff I buy, the less happy I seem to be.", "gold": ["epicurus", "thoreau", "buddha", "schopenhauer", "seneca"], "source": "smoke"}
+{"id": "s04", "query": "Why should I be scared of dying if I won't be around to experience it?", "gold": ["epicurus", "lucretius", "socrates_plato", "montaigne"], "source": "smoke"}
+{"id": "s05", "query": "It's not what happened to me that hurts, it's how I keep thinking about it.", "gold": ["epictetus", "marcus_aurelius", "seneca", "buddha"], "source": "smoke"}
+{"id": "s06", "query": "I want to stop copying everyone else and just trust my own gut.", "gold": ["emerson", "nietzsche", "kierkegaard"], "source": "smoke"}
+{"id": "s07", "query": "Whenever I'm free to choose anything, I feel dizzy and anxious.", "gold": ["kierkegaard", "sartre"], "source": "smoke"}
+{"id": "s08", "query": "When I chased happiness directly I got depressed; it only came when I focused on other things.", "gold": ["mill", "frankl"], "source": "smoke"}
+{"id": "s09", "query": "If I hold on to my anger at someone, it only burns me.", "gold": ["buddha", "seneca", "marcus_aurelius"], "source": "smoke"}
+{"id": "s10", "query": "Life feels like it swings between wanting things and being bored once I get them.", "gold": ["schopenhauer", "buddha"], "source": "smoke"}
+{"id": "s11", "query": "My dreams seem to show feelings I don't admit to myself during the day.", "gold": ["freud", "jung"], "source": "smoke"}
+{"id": "s12", "query": "I'd rather live simply in the woods than spend my life working for things I don't need.", "gold": ["thoreau", "epicurus", "zhuangzi"], "source": "smoke"}
+{"id": "s13", "query": "Sometimes doing less and going with the flow works better than forcing things.", "gold": ["laozi", "zhuangzi"], "source": "smoke"}
+{"id": "s14", "query": "I should treat people the way I'd want to be treated.", "gold": ["confucius", "kant"], "source": "smoke"}
+{"id": "s15", "query": "Good character isn't something you're born with, you build it by practicing every day.", "gold": ["aristotle", "confucius", "william_james"], "source": "smoke"}
+{"id": "s16", "query": "I lost my job and my reputation overnight, and now I see none of it was really mine.", "gold": ["boethius", "epictetus", "seneca"], "source": "smoke"}
+{"id": "s17", "query": "I only really started to understand myself when I began writing about my own life honestly.", "gold": ["montaigne", "augustine", "rousseau"], "source": "smoke"}
+{"id": "s18", "query": "Our feelings drive our decisions much more than logic does.", "gold": ["hume", "spinoza", "freud"], "source": "smoke"}
+{"id": "s19", "query": "Once I understood why I was jealous, the feeling lost most of its power over me.", "gold": ["spinoza", "freud"], "source": "smoke"}
+{"id": "s20", "query": "People are basically good, it's society and comparing ourselves to others that ruins us.", "gold": ["rousseau"], "source": "smoke"}
+{"id": "s21", "query": "Everybody should be free to live how they want as long as they don't hurt anyone.", "gold": ["mill"], "source": "smoke"}
+{"id": "s22", "query": "Hard times are what make me stronger.", "gold": ["nietzsche", "seneca", "marcus_aurelius"], "source": "smoke"}
+{"id": "s23", "query": "Believing that my life matters actually helps make it true.", "gold": ["william_james"], "source": "smoke"}
+{"id": "s24", "query": "Time goes so fast; most of my days are wasted on things that don't matter.", "gold": ["seneca", "marcus_aurelius", "thoreau"], "source": "smoke"}
+{"id": "s25", "query": "I feel restless all the time, like nothing I get ever fills the hole inside me.", "gold": ["augustine", "pascal", "schopenhauer", "buddha"], "source": "smoke"}
+{"id": "s26", "query": "I realized I don't actually know much, and that's where real learning starts.", "gold": ["socrates_plato", "montaigne"], "source": "smoke"}
+{"id": "s27", "query": "Everything changes and nothing lasts, so why cling to anything?", "gold": ["buddha", "marcus_aurelius", "zhuangzi"], "source": "smoke"}
+{"id": "s28", "query": "Even in the worst situation I can still choose how I respond.", "gold": ["frankl", "epictetus"], "source": "smoke"}
+{"id": "s29", "query": "I always feel like I'm not good enough and I keep trying to make up for it.", "gold": ["adler"], "source": "smoke"}
+{"id": "s30", "query": "Life has no built-in meaning, but I can still live it fully.", "gold": ["camus", "nietzsche", "sartre"], "source": "smoke"}

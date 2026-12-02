@@ -1,0 +1,35 @@
+{
+  "id": "buddha",
+  "name": "The Buddha (Siddhartha Gautama)",
+  "tradition": "Indian / Buddhist",
+  "has_texts": true,
+  "era": {
+    "text": "Ancient India, c. 5th c. BCE",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha"
+  },
+  "school": {
+    "text": "Buddhism",
+    "source": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+  },
+  "key_ideas": [
+    "life involves suffering (dukkha)",
+    "suffering comes from craving and attachment",
+    "everything is impermanent",
+    "the mind is the forerunner of all things",
+    "hatred is not ended by hatred"
+  ],
+  "life_problem": {
+    "text": "Born a prince and protected from hardship, he was deeply shaken when he first saw old age, sickness and death.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha ; https://en.wikipedia.org/wiki/Four_sights ; https://plato.stanford.edu/entries/mind-indian-buddhism/"
+  },
+  "response": {
+    "text": "He left his family and palace, tried extreme asceticism, gave it up for the 'middle way', attained awakening through meditation, and spent the rest of his life teaching.",
+    "source": "https://en.wikipedia.org/wiki/The_Buddha ; https://en.wikipedia.org/wiki/Four_sights ; https://plato.stanford.edu/entries/mind-indian-buddhism/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Buddha",
+    "https://en.wikipedia.org/wiki/Four_sights",
+    "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+  ],
+  "verified": false
+}

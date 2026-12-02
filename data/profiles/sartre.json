@@ -1,0 +1,34 @@
+{
+  "id": "sartre",
+  "name": "Jean-Paul Sartre",
+  "tradition": "Western",
+  "has_texts": false,
+  "era": {
+    "text": "France, 1905-1980",
+    "source": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre"
+  },
+  "school": {
+    "text": "Existentialism",
+    "source": "https://plato.stanford.edu/entries/sartre/"
+  },
+  "key_ideas": [
+    "existence precedes essence",
+    "we are condemned to be free",
+    "bad faith",
+    "hell is other people",
+    "radical responsibility"
+  ],
+  "life_problem": {
+    "text": "He lived through the Second World War, was captured as a prisoner of war in 1940, and lived under the German occupation of France.",
+    "source": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre ; https://plato.stanford.edu/entries/sartre/"
+  },
+  "response": {
+    "text": "After his release he joined resistance circles, wrote Being and Nothingness (1943), and argued that we are fully responsible for what we make of ourselves.",
+    "source": "https://en.wikipedia.org/wiki/Jean-Paul_Sartre ; https://plato.stanford.edu/entries/sartre/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Paul_Sartre",
+    "https://plato.stanford.edu/entries/sartre/"
+  ],
+  "verified": false
+}

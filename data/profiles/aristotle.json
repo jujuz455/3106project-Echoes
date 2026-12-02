@@ -1,0 +1,34 @@
+{
+  "id": "aristotle",
+  "name": "Aristotle",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Ancient Greece, 384-322 BCE",
+    "source": "https://en.wikipedia.org/wiki/Aristotle"
+  },
+  "school": {
+    "text": "Peripatetic school",
+    "source": "https://plato.stanford.edu/entries/aristotle-ethics/"
+  },
+  "key_ideas": [
+    "happiness (eudaimonia) is the activity of the soul in accordance with virtue",
+    "virtue is a habit, a mean between extremes",
+    "we become good by practising good actions",
+    "friendship is essential to a good life",
+    "humans are political animals"
+  ],
+  "life_problem": {
+    "text": "After Plato's death he was passed over as head of the Academy and left Athens; later, after Alexander the Great died, anti-Macedonian feeling forced him to flee Athens again.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle ; https://plato.stanford.edu/entries/aristotle-ethics/"
+  },
+  "response": {
+    "text": "He kept studying and teaching wherever he was, tutored Alexander, and founded his own school, the Lyceum, in Athens; when he fled the second time he reportedly said he would not let Athens sin twice against philosophy.",
+    "source": "https://en.wikipedia.org/wiki/Aristotle ; https://plato.stanford.edu/entries/aristotle-ethics/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aristotle",
+    "https://plato.stanford.edu/entries/aristotle-ethics/"
+  ],
+  "verified": false
+}

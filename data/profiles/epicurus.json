@@ -1,0 +1,34 @@
+{
+  "id": "epicurus",
+  "name": "Epicurus",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Hellenistic Greece, 341-270 BCE",
+    "source": "https://en.wikipedia.org/wiki/Epicurus"
+  },
+  "school": {
+    "text": "Epicureanism",
+    "source": "https://iep.utm.edu/epicur/"
+  },
+  "key_ideas": [
+    "pleasure as the absence of pain and disturbance (ataraxia)",
+    "death is nothing to us",
+    "simple desires are easy to satisfy",
+    "friendship is the greatest means to happiness",
+    "freedom from fear of the gods"
+  ],
+  "life_problem": {
+    "text": "He lived through the unstable decades after Alexander's death, his family were displaced settlers, and he suffered from painful illness (kidney stones) for much of his life.",
+    "source": "https://en.wikipedia.org/wiki/Epicurus ; https://iep.utm.edu/epicur/"
+  },
+  "response": {
+    "text": "He founded 'the Garden', a small community of friends living simply outside Athens, and on his last painful day wrote that the joy of remembering conversations with friends outweighed the pain.",
+    "source": "https://en.wikipedia.org/wiki/Epicurus ; https://iep.utm.edu/epicur/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Epicurus",
+    "https://iep.utm.edu/epicur/"
+  ],
+  "verified": false
+}

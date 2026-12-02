@@ -1,0 +1,34 @@
+{
+  "id": "freud",
+  "name": "Sigmund Freud",
+  "tradition": "Psychology",
+  "has_texts": true,
+  "era": {
+    "text": "Vienna, 1856-1939",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+  },
+  "school": {
+    "text": "Psychoanalysis",
+    "source": "https://iep.utm.edu/freud/"
+  },
+  "key_ideas": [
+    "the unconscious mind",
+    "repression",
+    "dreams are the royal road to the unconscious",
+    "the id, ego and superego",
+    "civilization requires the renunciation of instinct"
+  ],
+  "life_problem": {
+    "text": "He faced anti-Semitism and rejection from the medical establishment, suffered from his own neurotic symptoms, and in later life had painful jaw cancer and fled Nazi-occupied Vienna.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud ; https://iep.utm.edu/freud/"
+  },
+  "response": {
+    "text": "He analysed his own dreams (self-analysis) after his father's death, developed psychoanalysis, and kept writing until his death in London.",
+    "source": "https://en.wikipedia.org/wiki/Sigmund_Freud ; https://iep.utm.edu/freud/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sigmund_Freud",
+    "https://iep.utm.edu/freud/"
+  ],
+  "verified": false
+}

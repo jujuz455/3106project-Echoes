@@ -1,0 +1,34 @@
+{
+  "id": "spinoza",
+  "name": "Baruch Spinoza",
+  "tradition": "Western",
+  "has_texts": true,
+  "era": {
+    "text": "Dutch Republic, 1632-1677",
+    "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+  },
+  "school": {
+    "text": "Rationalism",
+    "source": "https://plato.stanford.edu/entries/spinoza/"
+  },
+  "key_ideas": [
+    "God or Nature",
+    "freedom is understanding necessity",
+    "emotions (affects) can be understood like lines and planes",
+    "a passion ceases to be a passion once we form a clear idea of it",
+    "the free man thinks of nothing less than death"
+  ],
+  "life_problem": {
+    "text": "In 1656 he was expelled (cherem) from Amsterdam's Jewish community for his ideas; later he was attacked as an atheist and his Theological-Political Treatise was banned.",
+    "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://plato.stanford.edu/entries/spinoza/"
+  },
+  "response": {
+    "text": "He lived quietly grinding lenses, refused a professorship at Heidelberg to keep his freedom to think, and wrote the Ethics, published only after his death.",
+    "source": "https://en.wikipedia.org/wiki/Baruch_Spinoza ; https://plato.stanford.edu/entries/spinoza/"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baruch_Spinoza",
+    "https://plato.stanford.edu/entries/spinoza/"
+  ],
+  "verified": false
+}
