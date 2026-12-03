@@ -90,7 +90,10 @@ def baseline_answer(llm, query, n_thinkers=3):
 
 
 # ---------- automatic grounding checks ----------
-_norm = lambda s: re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", s.lower())).strip()
+def _norm(s):
+    """lowercase, punctuation -> space, collapse whitespace (so '--', curly quotes etc. don't matter)."""
+    s = s.lower().replace("\u2019", "'").replace("'", "")
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]", " ", s)).strip()
 
 
 def extract_quotes(answer, min_words=4):
@@ -98,8 +101,15 @@ def extract_quotes(answer, min_words=4):
     return [q for q in qs if len(q.split()) >= min_words]
 
 
+def quote_found(quote, norm_corpus):
+    """A quote counts as verbatim if every piece of it (split at '...') of 3+ words is a
+    substring of the normalised corpus string. Shorter pieces are ignored."""
+    parts = [_norm(x) for x in re.split(r"\.\.\.|…", quote)]
+    parts = [x for x in parts if len(x.split()) >= 3]
+    return bool(parts) and all(x in norm_corpus for x in parts)
+
+
 def check_quotes(answer, passage_texts):
-    """Return [(quote, found_verbatim_bool)] - a quote counts as supported if its normalised
-    form is a substring of any normalised passage."""
-    corpus = [_norm(t) for t in passage_texts]
-    return [(q, any(_norm(q) in c for c in corpus)) for q in extract_quotes(answer)]
+    """Return [(quote, found_verbatim_bool)] against the given passages."""
+    corpus = "\n".join(_norm(t) for t in passage_texts)
+    return [(q, quote_found(q, corpus)) for q in extract_quotes(answer)]

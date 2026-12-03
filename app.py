@@ -1,15 +1,18 @@
 """Gradio demo:  python app.py   (set ECHOES_LLM=anthropic|ollama for rewriting + grounded answers)"""
+from dataclasses import replace
+
 import gradio as gr
 
-from echoes.pipeline import Echoes, PipelineConfig
+from echoes.pipeline import Echoes, PipelineConfig, load_tuned_config
 
 echoes = Echoes()
+BASE = load_tuned_config() or PipelineConfig()   # tuned on the tune split by scripts/tune.py
 
 
 def run(query, retriever, rewrite, rerank, profiles, n_thinkers):
     if not query.strip():
         return "", "", ""
-    cfg = PipelineConfig(retriever=retriever, rewrite=rewrite, rerank=rerank, profiles=profiles)
+    cfg = replace(BASE, retriever=retriever, rewrite=rewrite, rerank=rerank, profiles=profiles)
     text, ranked, trace = echoes.answer(query, cfg, n_thinkers=int(n_thinkers))
     table = "| # | Thinker | Score | Best passage | Top-3 avg | Profile |\n|---|---|---|---|---|---|\n"
     for i, t in enumerate(ranked[:10], 1):
@@ -26,10 +29,10 @@ with gr.Blocks(title="Echoes") as demo:
     gr.Markdown("# Echoes\nType one of your own ideas about life. Echoes finds the philosophers and psychologists who said something similar, using their own writing.")
     q = gr.Textbox(label="Your idea", placeholder="No matter how hard I try, the outcome is mostly luck.", lines=2)
     with gr.Row():
-        retriever = gr.Radio(["hybrid", "dense", "bm25"], value="hybrid", label="Retriever")
-        rewrite = gr.Checkbox(value=True, label="Query rewriting (needs LLM)")
-        rerank = gr.Checkbox(value=True, label="Cross-encoder re-ranking")
-        profiles = gr.Checkbox(value=True, label="Use thinker profiles")
+        retriever = gr.Radio(["hybrid", "dense", "bm25"], value=BASE.retriever, label="Retriever")
+        rewrite = gr.Checkbox(value=BASE.rewrite, label="Query rewriting (needs LLM)")
+        rerank = gr.Checkbox(value=BASE.rerank, label="Cross-encoder re-ranking")
+        profiles = gr.Checkbox(value=BASE.profiles, label="Use thinker profiles")
         n = gr.Slider(1, 5, value=3, step=1, label="Thinkers to show")
     btn = gr.Button("Find echoes", variant="primary")
     out = gr.Markdown()

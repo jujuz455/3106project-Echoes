@@ -1,0 +1,1823 @@
+{
+ "aggregate": {
+  "grounded": {
+   "answers": 30,
+   "sections": 88,
+   "answers_without_quote": 0,
+   "thinkers_outside_corpus": 0,
+   "quotes": 97,
+   "verbatim": 79,
+   "answers_with_fabricated_quote": 3,
+   "citations": 145,
+   "bad_citations": 0,
+   "wrong_thinker": 13,
+   "not_found": 5,
+   "unverifiable": 0,
+   "verbatim_other": 0
+  },
+  "baseline": {
+   "answers": 30,
+   "sections": 90,
+   "answers_without_quote": 9,
+   "thinkers_outside_corpus": 9,
+   "answers_with_fabricated_quote": 21,
+   "quotes": 73,
+   "not_found": 63,
+   "unverifiable": 8,
+   "verbatim": 1,
+   "wrong_thinker": 1,
+   "verbatim_other": 0
+  }
+ },
+ "per_query": [
+  {
+   "id": "m_confucius_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "confucius",
+     "aristotle",
+     "seneca"
+    ],
+    "quotes": [
+     {
+      "thinker": "confucius",
+      "heading": "Confucius",
+      "quote": "The filial piety of now-a-days means the support of one's parents. But dogs and horses likewise are able to do something in the way of support;-- without reverence, what is there to distinguish the one support given from the other?",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "our parents in preference to all others, as being their debtors, and because it is more honourable to succour in these respects the authors of our existence than ourselves.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "parents, or make their children behave worse to them, nay, better; for virtue is naturally ambitious, and wishes to outstrip those who are before it.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "rousseau",
+     "freud"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_spinoza_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "spinoza",
+     "william_james",
+     "boethius"
+    ],
+    "quotes": [
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "fate is the disposition inherent in all things which move, through which providence joins all things in their proper order",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "Physics is but one chapter in the great jugglery which our conceiving faculty is forever playing with {130} the order of being as it presents itself to our reception",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "boethius",
+      "heading": "Boethius",
+      "quote": "fate is the disposition inherent in all things which move, through which providence joins all things in their proper order",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "hume",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "I don't think God made the world for any purpose; things just follow from the way reality is.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "hume",
+      "heading": "**David Hume**",
+      "quote": "things just follow from the way reality is.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Bertrand Russell**",
+      "quote": "things just follow from the way reality is.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_boethius_3",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "boethius",
+     "william_james",
+     "zhuangzi"
+    ],
+    "quotes": [
+     {
+      "thinker": "boethius",
+      "heading": "Boethius",
+      "quote": "For if He thinks of events which possibly may not happen at all as inevitably destined to come to pass, He is deceived; and this it is not only impious to believe, but even so much as to express in words.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "The creator's plan of the universe would thus be left blank as to many of its actual details, but all possibilities would be marked down.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "zhuangzi",
+      "heading": "Zhuangzi",
+      "quote": "Heaven from all creatures hides the book of Fate, All but the page prescribed, their present state.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 9,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_montaigne_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "montaigne",
+     "emerson"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "A grave seriousness now takes the place of that early extravagance of spirit; and the change is noticeable even in the expression of a man's face.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "I have found, that being well, I have had maladies in much greater horror than when really afflicted with them.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "emerson",
+      "heading": "Ralph Waldo Emerson",
+      "quote": "This old age ought not to creep on a human mind.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "sartre",
+     "kierkegaard"
+    ],
+    "quotes": [
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Søren Kierkegaard**",
+      "quote": "The Sickness Unto Death",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Søren Kierkegaard**",
+      "quote": "the leap of faith,",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_schopenhauer_6",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "seneca",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "think about is, what will people say; and nearly half the troubles and bothers of life may be traced to our anxiety on this score",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "another gives his whole soul to gain, caring nothing for the means by which he amasses it",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "the vain person rejoices over EVERY good opinion which he hears about himself",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "rousseau",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "socrates_plato",
+      "heading": "**Socrates**",
+      "quote": "The unexamined life is not worth living.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "The social contract is a pact between the people and the government.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "The ego is the part of the mind that mediates between the conscious and unconscious.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_epictetus_4",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "mill",
+     "epictetus"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "If you do not, at first you will approach it with alacrity, without having thought of the things which will follow; but afterwards, when certain base (ugly) things have shown themselves, you will be ashamed.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "What are called duties to ourselves are not socially obligatory, unless circumstances render them at the same time duties to others.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "epictetus",
+      "heading": "Epictetus",
+      "quote": "If you do not, at first you will approach it with alacrity, without having thought of the things which will follow; but afterwards, when certain base (ugly) things have shown themselves, you will be ashamed.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "kant",
+     "freud"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_emerson_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "freud",
+     "william_james",
+     "jung"
+    ],
+    "quotes": [
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": " feeling, which is a sense of oneness with the universe. This feeling is a ",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": " to the ego-feeling of maturity, and is characterized by a sense of ",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": "the notion of limitless extension and oneness with the universe—the same feeling as that described by my friend as ‘oceanic’",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "unseen or mystical world,",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "unison of my spirit with His",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "limitless extension and oneness with the universe",
+      "status": "wrong_thinker"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "emerson",
+     "jung"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_pascal_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "pascal",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "For it is this which principally hinders us from reflecting upon ourselves, and which makes us insensibly ruin ourselves.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "pascal",
+      "heading": "Blaise Pascal",
+      "quote": "For it is this which principally hinders us from reflecting upon ourselves, and which makes us insensibly ruin ourselves.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "We are only troubled by the fears which we, and not nature, give ourselves, for they add to the state in which we are the passions of the state in which we are not.",
+      "status": "wrong_thinker"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "schopenhauer",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "**Arthur Schopenhauer**",
+      "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_epicurus_5",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "mill",
+     "aristotle",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "genial flow of good spirits",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "Himself is the source of the best and most a man can be or achieve.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "It is not wealth but character that lasts.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "To be happy means to be self-sufficient.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "mill",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_schopenhauer_2",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "mill",
+     "zhuangzi"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "a measure of intellect far surpassing the ordinary, is as unnatural as it is abnormal",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "great intellectual gifts mean an activity pre-eminently nervous in its character, and consequently a very high degree of susceptibility to pain in every form",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "tranquillity, and excitement. With much tranquillity, many find that they can be content with very little pleasure: with much excitement, many can reconcile themselves to a considerable quantity of pain",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "zhuangzi",
+      "heading": "Zhuangzi",
+      "quote": "is to be found in contentment. Too much is always a curse, most of all in wealth",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "mill",
+     "kierkegaard"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kierkegaard",
+      "heading": "Søren Kierkegaard",
+      "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_spinoza_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "nietzsche",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "By thus trying to get a direct and immediate result out of what has no really direct or immediate existence, they fall into the kind of folly which is called vanity--the appropriate term for that which has no solid or instrinsic value.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "keeping bravely to the surface, the fold and the skin.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "Oh, those Greeks! They knew how to live: for that purpose it is necessary to keep bravely to the surface, the fold and the skin; to worship appearance, to believe in forms, tones, and words, in the whole Olympus of appearance!",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "a deepened sense of the significance of a maxim or formula.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "would seem to be that deepened sense of the significance of a maxim or formula which occasionally sweeps over one.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "nietzsche",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "socrates_plato",
+      "heading": "Plato",
+      "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "socrates_plato",
+      "heading": "Plato",
+      "quote": "The uneducated many, and the clever few, are equally deceived by appearances.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "You must have chaos within you to give birth to a dancing star.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": "The unconscious is the true and profoundest part of our nature.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_schopenhauer_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "jung",
+     "schopenhauer",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "dissolution of the persona",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "The dissolution of the persona results in the release of phantasy, which apparently is nothing else but the functioning of the collective psyche.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "Let me advise you, then, to form the habit of taking some of your solitude with you into society...",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "horrible dread at the pit of my stomach",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "I awoke morning after morning with a horrible dread at the pit of my stomach...",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "nietzsche",
+     "kierkegaard",
+     "jung"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_buddha_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "schopenhauer",
+     "mill"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "prosperities are the same discipline and instruction to me that adversities and rods are to others",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "A man can be himself only so long as he is alone; and if he does not love solitude, he will not love freedom",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "the cultivation in ourselves of a sensitive feeling on the subject of veracity, is one of the most useful, and the enfeeblement of that feeling one of the most hurtful",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_freud_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "freud",
+     "jung",
+     "augustine"
+    ],
+    "quotes": [
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": "from their dreams almost all the insight to which the study of the neuroses has led",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "patients may deceive the doctor by making use--perhaps involuntarily--of his expressions",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "augustine",
+      "heading": "Augustine of Hippo",
+      "quote": "dreams not only not, through images of sense, commit those debasing corruptions",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "freud",
+     "jung",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "The unconscious mind is a reservoir of repressed thoughts, feelings, and memories that influence our behavior and emotions.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "jung",
+      "heading": "**Carl Jung**",
+      "quote": "The unconscious is a storehouse of archetypes, or universal symbols and images, that shape our thoughts and behaviors.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The unconscious mind is a reservoir of thoughts, feelings, and memories that are not accessible to conscious awareness.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_kant_9",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "kant",
+     "spinoza"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "For Moral Virtue has for its object-matter pleasures and pains, because by reason of pleasure we do what is bad, and by reason of pain decline doing what is right",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "or fear, but from duty- then his maxim has a moral worth",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "He, who lives under the guidance of reason, desires for others the good which he seeks for himself",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epictetus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_kant_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "mill",
+     "aristotle",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "action does not necessarily indicate a virtuous character",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "the Liberal are liked almost best of all virtuous characters, because they are profitable to others",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "the praise of the unselfish, self-sacrificing, virtuous person... has in any case not originated out of the spirit of unselfishness!",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "sartre",
+     "nietzsche",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "sartre",
+      "heading": "**Jean-Paul Sartre**",
+      "quote": "I only do good deeds to avoid feeling guilty, not because I genuinely care about others.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "sartre",
+      "heading": "**Jean-Paul Sartre**",
+      "quote": "Existentialism is a Humanism",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "One does not 'help' others out of love for them, but rather out of love for oneself.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Ayn Rand**",
+      "quote": "Altruism is a destructive force, as it encourages individuals to sacrifice their own interests for the sake of others.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "**Ayn Rand**",
+      "quote": "The Virtue of Selfishness",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_buddha_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "seneca",
+     "epictetus",
+     "montaigne"
+    ],
+    "quotes": [
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "for an unhappy sloth favours the growth of envy, and men who cannot succeed themselves wish every one else to be ruined",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "epictetus",
+      "heading": "Epictetus",
+      "quote": "the human mind is naturally nimble and apt at movement: it delights in every opportunity of excitement and forgetfulness of itself",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "idleness is to me a very painful labour, and very prejudicial to my health",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "kant",
+     "william_james"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_zhuangzi_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "marcus_aurelius",
+     "pascal",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "marcus_aurelius",
+      "heading": "Marcus Aurelius",
+      "quote": "For it is according to nature, and nothing is evil which is according to nature.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "pascal",
+      "heading": "Blaise Pascal",
+      "quote": "Since everything then is cause and effect, dependent and supporting, mediate and immediate, and all is held together by a natural though imperceptible chain, which binds together things most distant and most different...",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "That Time works great changes, and that all things are in their nature fleeting--these are truths that should never be forgotten.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 5,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     null,
+     "buddha",
+     "epicurus"
+    ],
+    "quotes": [
+     {
+      "thinker": null,
+      "heading": "**Heraclitus**",
+      "quote": "No man ever steps in the same river twice, for it's not the same river and he's not the same man.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "buddha",
+      "heading": "**Buddha (Siddhartha Gautama)**",
+      "quote": "The world is constantly changing, and we must learn to adapt to these changes.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "We should not be disturbed by things that are beyond our control.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_epicurus_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "schopenhauer",
+     "aristotle"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "people commonly call Fate is, as a general rule, nothing but their own stupid and foolish conduct.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "Choice and for the sake of the things themselves which are done.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "at once a man of Practical Wisdom and of Imperfect Self-Control: because the character of Practical Wisdom includes, as we showed before, goodness of moral character.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epictetus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "It's not what happens to you, but how you react to it that matters.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Act as if the maxim of your action were to become a universal law.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The greatest discovery of all time is that a person can change their future by merely changing their attitude.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_lucretius_1",
+   "grounded": {
+    "n_sections": 1,
+    "thinkers": [
+     "pascal"
+    ],
+    "quotes": [
+     {
+      "thinker": "pascal",
+      "heading": "Blaise Pascal",
+      "quote": "True fear comes from faith; false fear comes from doubt",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "hume",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "hume",
+      "heading": "**David Hume**",
+      "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_rousseau_3",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "rousseau",
+     "mill",
+     "emerson"
+    ],
+    "quotes": [
+     {
+      "thinker": "rousseau",
+      "heading": "Jean-Jacques Rousseau",
+      "quote": "each city has its own, which is paid for by the people: each district its own, still paid for by the people",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "the nation did not need to be protected against its own will",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "emerson",
+      "heading": "Ralph Waldo Emerson",
+      "quote": "the appearance of the wise man the State expires",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "rousseau",
+     null
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "m_laozi_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "laozi",
+     "nietzsche",
+     "epictetus"
+    ],
+    "quotes": [
+     {
+      "thinker": "laozi",
+      "heading": "Laozi",
+      "quote": "Strength of the Weak",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "laozi",
+      "heading": "Laozi",
+      "quote": "There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it;",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "Strength of the Weak",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it;",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "epictetus",
+      "heading": "Epictetus",
+      "quote": "like a stone, how shall we then be able to deal with him by argument?",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 13,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "laozi",
+     "nietzsche",
+     "jung"
+    ],
+    "quotes": [
+     {
+      "thinker": "laozi",
+      "heading": "Lao Tzu",
+      "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "laozi",
+      "heading": "Lao Tzu",
+      "quote": "The softest thing in the world overcomes the hardest.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "The weak and the weary are the ones who are most capable of great deeds.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "The weak are always the ones who are most capable of great things.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_seneca_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "seneca",
+     "aristotle",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "impulse: now, no impulse can take place without the consent of the mind",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 4,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "epicurus",
+     "freud"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_lucretius_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "marcus_aurelius",
+     "lucretius",
+     "pascal"
+    ],
+    "quotes": [
+     {
+      "thinker": "marcus_aurelius",
+      "heading": "Marcus Aurelius",
+      "quote": "The objects of sense are easily changed and never stand still",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "lucretius",
+      "heading": "Lucretius",
+      "quote": "Nothing for us there is to dread in death",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "pascal",
+      "heading": "Blaise Pascal",
+      "quote": "I see those frightful spaces of the universe which surround me, and I find myself tied to one corner of this vast expanse",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "hume",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "When I am dead, I shall be nothing, and when I am nothing, I shall not be affected by anything.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "hume",
+      "heading": "**David Hume**",
+      "quote": "When I am dead, I shall be nothing, and when I am nothing, I shall not be affected by anything.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Alan Watts**",
+      "quote": "When I am gone, nothing that happens to my body or the world will affect me, no matter what.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_confucius_4",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "william_james",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "the quality of the habits that shall be formed depends on these",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "Passivity, not activity; relaxation, not intentness, should be now the rule",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "Why do you regard this, and just this, as right?—",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "kant",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "socrates_plato",
+      "heading": "**Socrates**",
+      "quote": "I know that I know nothing",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "The moral law within me commands me to act in accordance with it",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "The ego is the part of the mind that is conscious and rational",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_jung_6",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "jung",
+     "schopenhauer",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "The introvert feels also, very deeply indeed, almost too deeply; that is why an English investigator has gone so far as to describe his as 'the emotional type.'",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "in the turmoil of life. When you find human society disagreeable and feel yourself justified in flying to solitude, you can be so constituted as to be unable to bear the depression of it for any length of time...",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "freud",
+      "heading": "Sigmund Freud",
+      "quote": "the ego detaches itself from the external world. It is more correct to say: Originally the ego includes everything, later it detaches from itself the external world.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kierkegaard",
+     "nietzsche",
+     "sartre"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_emerson_2",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "mill",
+     "kant"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": " is closely tied to the idea of a person's inherent character, rather than external circumstances. He argues that virtues are not feelings or capacities, but rather states that arise from a person's character. ",
+      "status": "not_found"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "This feeling, when disinterested, and connecting itself with the pure idea of duty, and not with some particular form of it, or with any of the merely accessory circumstances, is the essence of Conscience;",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "the other talents of the mind, however they may be named, or courage, resolution, perseverance, as qualities of temperament, are undoubtedly good and desirable in many respects; but these gifts of nature may also become extremely bad and mischievous if the will which is to make use of them, and which, therefore, constitutes what is called character, is not good.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Grounding for the Metaphysics of Morals",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The Principles of Psychology",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_socrates_plato_6",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "mill",
+     "montaigne",
+     "spinoza"
+    ],
+    "quotes": [
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "If not the public, at least the philosophers and theologians who are to resolve the difficulties, must make themselves",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "Let us then, for once, consider a man alone, without foreign assistance, armed only with his own proper arms, and unfurnished of the divine",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "This misconception will easily be laid aside by one, who reflects on the nature of knowledge",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kant",
+     null,
+     "rousseau"
+    ],
+    "quotes": [
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "The understanding can make nothing of it, and the imagination cannot adequately express it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Critique of Pure Reason",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**John Dewey**",
+      "quote": "The only way to get a true understanding of anything is to get at the underlying facts.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "The true way to correct the errors of the human mind is to explain them.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_seneca_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "seneca",
+     "kant",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "it is easier not to admit them than to keep them in order when admitted",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "a good will appears to constitute the indispensable condition even of being worthy of happiness",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "our doing must determine what we leave undone; in that we do, we leave undone",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epictetus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "It's not what happens to you, but how you react to it, that matters.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Reason must be the guide of life.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The greatest discovery of all time is that a person can change their future by merely changing their thoughts.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_montaigne_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "seneca",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "The whole life of philosophers is the meditation of death.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "A good conscience is of value on the rack, or in the fire; though fire be applied to each of our limbs, gradually encircle our living bodies, and burst our heart, yet if our heart be filled with a good conscience, it will rejoice in the fire which will make its good faith shine before the world.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "We are not always able to form new ideas about; our surroundings, or to command original thoughts: they come if they will, and when they will.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "seneca",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
+      "status": "not_found"
+     }
+    ]
+   }
+  }
+ ]
+}

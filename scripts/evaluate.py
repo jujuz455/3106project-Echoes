@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from echoes.config import RESULTS_DIR  # noqa: E402
-from echoes.pipeline import Echoes, PipelineConfig  # noqa: E402
+from echoes.pipeline import Echoes, PipelineConfig, load_tuned_config  # noqa: E402
 
 ABLATIONS = {
     "bm25":                 PipelineConfig(retriever="bm25", rewrite=False, rerank=False, profiles=False),
@@ -29,6 +29,21 @@ ABLATIONS = {
     "full, bm25 only":      PipelineConfig(retriever="bm25", rewrite=True, rerank=True, profiles=True),
     "full, dense only":     PipelineConfig(retriever="dense", rewrite=True, rerank=True, profiles=True),
 }
+
+
+def tuned_ablations():
+    """Ablations around the config chosen by scripts/tune.py (empty if not tuned yet)."""
+    t = load_tuned_config()
+    if t is None:
+        return {}
+    out = {"tuned": t,
+           "tuned - rewrite": replace(t, rewrite=False),
+           "tuned - rerank": replace(t, rerank=False),
+           "tuned - profiles": replace(t, profiles=False)}
+    for r in ("bm25", "dense", "hybrid"):
+        if r != t.retriever:
+            out[f"tuned, {r} only" if r != "hybrid" else "tuned, hybrid"] = replace(t, retriever=r)
+    return out
 
 
 def split_of(item_id):
@@ -53,7 +68,8 @@ def evaluate(echoes, items, cfg, verbose=False):
         top1 += rank == 1
         top5 += rank is not None and rank <= 5
         mrr += 1.0 / rank if rank else 0.0
-        rows.append({"id": it["id"], "rank": rank, "top5": names[:5], "gold": it["gold"]})
+        rows.append({"id": it["id"], "rank": rank, "top5": names[:5], "gold": it["gold"],
+                     "source": it.get("source")})
         if verbose:
             mark = "✓" if rank == 1 else ("~" if rank and rank <= 5 else "✗")
             print(f"{mark} {it['id']:<6} rank={rank}  top3={names[:3]}  gold={it['gold']}  | {it['query'][:60]}")
@@ -72,14 +88,16 @@ def main():
 
     items = load(args.data, args.split)
     echoes = Echoes()
-    names = list(ABLATIONS) if args.ablations else (args.configs or ["full (+rewrite)"])
+    configs = {**ABLATIONS, **tuned_ablations()}
+    default = "tuned" if "tuned" in configs else "full (+rewrite)"
+    names = list(configs) if args.ablations else (args.configs or [default])
     if not echoes.llm.available:
         print("NOTE: ECHOES_LLM=none -> query rewriting is skipped; '+rewrite' configs equal their no-rewrite twins.\n")
 
     results = {}
     print(f"{'config':<22} {'n':>4} {'Top-1':>7} {'Top-5':>7} {'MRR':>7}")
     for name in names:
-        m, rows = evaluate(echoes, items, ABLATIONS[name], verbose=args.verbose)
+        m, rows = evaluate(echoes, items, configs[name], verbose=args.verbose)
         results[name] = {"metrics": m, "rows": rows}
         print(f"{name:<22} {m['n']:>4} {m['top1']:>7.3f} {m['top5']:>7.3f} {m['mrr']:>7.3f}")
 

@@ -1,0 +1,23 @@
+{
+ "config": {
+  "retriever": "hybrid",
+  "rewrite": true,
+  "rerank": true,
+  "profiles": true,
+  "weights": {
+   "w_max": 0.3,
+   "w_avg": 0.3,
+   "w_prof": 0.4,
+   "top_n": 3
+  },
+  "w_dense": 0.85,
+  "rerank_blend": 0.25
+ },
+ "tune_metrics": {
+  "n": 112,
+  "top1": 0.375,
+  "top5": 0.7232142857142857,
+  "mrr": 0.5237382837906722
+ },
+ "n_tune": 112
+}

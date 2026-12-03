@@ -1,0 +1,14 @@
+Hallucination check: 30 test-split sentences, LLM = llama3.1:8b
+                                      grounded    LLM-only
+quotes                                      97          73
+  verbatim, right thinker                81.4%        1.4%
+  verbatim, but WRONG thinker            13.4%        1.4%
+  not in corpus (fabricated*)             5.2%       86.3%
+  thinker not in corpus (can't check)        0.0%       11.0%
+answers with >=1 fabricated quote        10.0%       70.0%
+answers with no quote at all              0.0%       30.0%
+thinkers named outside our corpus            0           9
+citations / invalid IDs                  145/0         n/a
+* for the LLM-only baseline 'not in corpus' means not in OUR translation of that thinker's texts:
+  a real quote from a different translation or a book we don't have also lands here, so check
+  a sample of these by hand before calling them fabricated.

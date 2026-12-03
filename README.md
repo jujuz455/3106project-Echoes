@@ -50,9 +50,14 @@ export ECHOES_LLM=ollama      # local model, e.g. `ollama pull llama3.1:8b`; ECH
 ```bash
 python app.py                                                     # Gradio demo
 python scripts/evaluate.py --data data/eval/smoke.jsonl -v        # quick sanity check
-python scripts/evaluate.py --data data/eval/testset.jsonl --split test --ablations
-ECHOES_LLM=anthropic python scripts/make_testset.py               # draft ~300 test sentences for hand review
+ECHOES_LLM=ollama python scripts/make_testset.py                  # draft ~300 test sentences for hand review
+ECHOES_LLM=ollama python scripts/tune.py                          # grid search on the TUNE split -> results/tuned_config.json
+ECHOES_LLM=ollama python scripts/evaluate.py --data data/eval/testset.jsonl --split test --ablations
+python scripts/analyze.py                                         # CIs, significance, per-thinker, confusions -> results/analysis/
+ECHOES_LLM=ollama python scripts/hallucination.py --n 30          # grounded vs LLM-only quote check
 ```
+
+`app.py` and `evaluate.py` use `results/tuned_config.json` when it exists ("tuned" configs).
 
 ## Evaluation plan (proposal §4)
 
