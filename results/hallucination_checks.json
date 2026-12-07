@@ -1,31 +1,31 @@
 {
  "aggregate": {
   "grounded": {
-   "answers": 30,
-   "sections": 88,
+   "answers": 50,
+   "sections": 144,
    "answers_without_quote": 0,
    "thinkers_outside_corpus": 0,
-   "quotes": 97,
-   "verbatim": 79,
-   "answers_with_fabricated_quote": 3,
-   "citations": 145,
+   "quotes": 158,
+   "verbatim": 131,
+   "answers_with_fabricated_quote": 5,
+   "citations": 235,
    "bad_citations": 0,
-   "wrong_thinker": 13,
-   "not_found": 5,
+   "wrong_thinker": 19,
+   "not_found": 8,
    "unverifiable": 0,
    "verbatim_other": 0
   },
   "baseline": {
-   "answers": 30,
-   "sections": 90,
-   "answers_without_quote": 9,
-   "thinkers_outside_corpus": 9,
-   "answers_with_fabricated_quote": 21,
-   "quotes": 73,
-   "not_found": 63,
-   "unverifiable": 8,
-   "verbatim": 1,
-   "wrong_thinker": 1,
+   "answers": 50,
+   "sections": 150,
+   "answers_without_quote": 12,
+   "thinkers_outside_corpus": 20,
+   "answers_with_fabricated_quote": 38,
+   "quotes": 142,
+   "not_found": 111,
+   "unverifiable": 24,
+   "verbatim": 5,
+   "wrong_thinker": 2,
    "verbatim_other": 0
   }
  },
@@ -1815,6 +1815,1299 @@
       "heading": "William James",
       "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
       "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_kant_8",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "kant",
+     "mill",
+     "aristotle"
+    ],
+    "quotes": [
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "Now morality, and humanity as capable of it, is being an end in itself, could be a source of definite laws; then in this and this alone would lie the source of a possible categorical imperative, i.e., a practical law.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "Virtue, according to the utilitarian doctrine, is not naturally and originally part of the end, but it is capable of becoming so; and in those who love it disinterestedly it has become so, and is desired and cherished, not as a means to happiness, but as a part of their happiness.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "Happiness is mostly thought to be, for this we choose always for its own sake, and never with a view to any other.",
+      "status": "not_found"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kant",
+     "rousseau",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Act as if the maxim of your action were to become a universal law.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "Man is born free, but everywhere he is in chains.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Martin Buber**",
+      "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "**Martin Buber**",
+      "quote": "The primary word is the word 'I-Thou'.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_boethius_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "seneca",
+     "schopenhauer",
+     "nietzsche"
+    ],
+    "quotes": [
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "He fears the gods, the witnesses of all ingratitude; he is tortured by the thought of the benefit which he has misapplied",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "For, as we advance in years, it becomes in a greater or less degree clear that all happiness is chimerical in its nature, and that pain alone is real",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "kant",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "1. **Aristotle**",
+      "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "2. **Immanuel Kant**",
+      "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "3. **Sigmund Freud**",
+      "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_nietzsche_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "william_james",
+     "hume",
+     "marcus_aurelius"
+    ],
+    "quotes": [
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "The universe is either a confusion, and a mutual involution of things, and a dispersion, or it is unity and order and providence.",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "hume",
+      "heading": "David Hume",
+      "quote": "For as actions are objects of our moral sentiment, so far only as they are indications of the internal character, passions, and affections...",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "marcus_aurelius",
+      "heading": "Marcus Aurelius",
+      "quote": "The universe is either a confusion, and a mutual involution of things, and a dispersion, or it is unity and order and providence.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "nietzsche",
+     "sartre",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "My formula for greatness in a human being is amor fati: that one wants nothing to be different, not forward, not backward, not in all eternity. Not merely bear what is necessary, still less conceal it—all idealism is mendaciousness in the face of what is necessary—but love it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "sartre",
+      "heading": "**Jean-Paul Sartre**",
+      "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "sartre",
+      "heading": "**Jean-Paul Sartre**",
+      "quote": "Man is condemned to be free; because once thrown into the world, he is forced to choose.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "**Arthur Schopenhauer**",
+      "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "**Arthur Schopenhauer**",
+      "quote": "The world is my representation: the sun, the moon, the stars, the sky, the earth, and all visible things, are but a representation of my mind.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_montaigne_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "socrates_plato",
+     "spinoza"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "I can't really say I know anything for sure, and I'm kind of fine with that.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "The ignorance that knows itself, judges and condemns itself, is not an absolute ignorance; to be such, it must be ignorant of itself; so that the profession of the Pyrrhonians is to waver, doubt, and inquire, not to make themselves sure of, or responsible to themselves for any thing.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "socrates_plato",
+      "heading": "Socrates (as written by Plato)",
+      "quote": "I know but little of the world below, I do not suppose that I know.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "socrates_plato",
+      "heading": "Socrates (as written by Plato)",
+      "quote": "Nothing can be more certain. Good. But if there be anything which is of such a nature as to be and not to be, that will have a place intermediate between pure being and the absolute negation of being?",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "No one, who has a true idea, is ignorant that a true idea involves the highest certainty.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "For to have a true idea is only another expression for knowing a thing perfectly, or as well as possible.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 9,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "socrates_plato",
+      "heading": "**Socrates**",
+      "quote": "I know that I know nothing",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "I had to deny knowledge in order to make room for faith",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The truth is that our normal waking consciousness is but one special type of consciousness, whilst they themselves are but a variety of modes of consciousness",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_marcus_aurelius_6",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "mill",
+     "marcus_aurelius"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "such then is to Man the life in accordance with pure Intellect (since this Principle is most truly Man), and if so, then it is also the happiest",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "Those who have most natural feeling, are always those whose cultivated feelings may be made the strongest",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "marcus_aurelius",
+      "heading": "Marcus Aurelius",
+      "quote": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 8,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "rousseau",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "Discourse on the Origin of Inequality",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The Will to Believe",
+      "status": "verbatim"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_william_james_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "william_james",
+     "nietzsche",
+     "emerson"
+    ],
+    "quotes": [
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "the physical change which came at that time was, first, the result of a change wrought within me by a change of mental state; and, secondly, that that change of mental state was not, save in a very secondary way, brought about through the",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "emerson",
+      "heading": "Ralph Waldo Emerson",
+      "quote": "Nothing can bring you peace but yourself. Nothing can bring you peace but the triumph of principles",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "william_james",
+     "epictetus",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "Believe that you can do them, and you will do them.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "It's not what happens to you, but how you react to it that matters.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Albert Bandura**",
+      "quote": "Self-efficacy is the belief in one's capacity to execute the actions required to produce given attainments.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_nietzsche_3",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "epictetus",
+     "nietzsche",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epictetus",
+      "heading": "Epictetus",
+      "quote": "I am free, 'he' must obey",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "I am free, 'he' must obey",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "I am free, 'he' must obey",
+      "status": "wrong_thinker"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kant",
+     "freud",
+     "sartre"
+    ],
+    "quotes": [
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Grounding for the Metaphysics of Morals",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "The Ego and the Id",
+      "status": "not_found"
+     },
+     {
+      "thinker": "sartre",
+      "heading": "**Jean-Paul Sartre**",
+      "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_aristotle_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "mill",
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "the happy man lives well and does well",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "happiness is made up",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "To be happy means to be self-sufficient",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_nietzsche_4",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "nietzsche",
+     "jung",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "our 'own way' is a thing too hard and insistent, and too far removed from the love and gratitude of others,—we escape from it and from our most personal conscience",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "jung",
+      "heading": "Carl Jung",
+      "quote": "The mistake is, therefore, neither in the collective psyche nor in the individual psyche, but in allowing the one to exclude the other",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "the sense that life had any meaning whatever was for a time wholly withdrawn",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "nietzsche",
+     "kierkegaard",
+     "camus"
+    ],
+    "quotes": [
+     {
+      "thinker": "nietzsche",
+      "heading": "**Nietzsche**",
+      "quote": "My formula for greatness in a human being is amor fati: that one wants nothing to be different, not forward, not backward, not in all eternity. Not merely bear what is necessary, still less conceal it—all idealism is mendaciousness in the face of what is necessary—but love it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Kierkegaard**",
+      "quote": "The most painful state of being is remembering the future, particularly the one you'll never have.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "camus",
+      "heading": "**Camus**",
+      "quote": "The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_aristotle_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "montaigne",
+     "emerson"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "excessive Friendship which implies but one object",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "This friendship that possesses the whole soul, and there rules and sways with an absolute sovereignty, cannot possibly admit of a rival",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "emerson",
+      "heading": "Ralph Waldo Emerson",
+      "quote": "to lose their cartilages; the entrance of a friend adds grace, boldness, and eloquence to him",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "rousseau",
+     "kierkegaard"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_socrates_plato_10",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "aristotle",
+     "seneca",
+     "montaigne"
+    ],
+    "quotes": [
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "the Brave man cannot be frighted from his propriety",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "no courage is so great as that which is born of utter desperation",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "fear does then manifest its utmost power when it throws us upon a valiant despair",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "nietzsche",
+     "kierkegaard"
+    ],
+    "quotes": [
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "Beyond Good and Evil",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Søren Kierkegaard**",
+      "quote": " that prevents individuals from taking action and living authentically. (",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_william_james_3",
+   "grounded": {
+    "n_sections": 1,
+    "thinkers": [
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "an innate feeling that everything I see has a meaning, if I could but understand it",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "socrates_plato",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "socrates_plato",
+      "heading": "**Plato**",
+      "quote": "The highest knowledge is knowledge of the highest good.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Critique of Practical Reason",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "Two things fill the mind with wonder and awe...",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The Varieties of Religious Experience",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The more perfect the faith, the more completely will the individual feel the presence of the divine.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_augustine_9",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "augustine",
+     "schopenhauer",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "augustine",
+      "heading": "Augustine of Hippo",
+      "quote": "Future things then are not yet: and if they be not yet, they are not: and if they are not, they cannot be seen; yet foretold they may be from things present, which are already, and are seen.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "The present alone is true and actual; it is the only time which possesses full reality, and our existence lies in it exclusively.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "An ultimate datum, even though it be logically unrationalized, will, if its quality is such as to define expectancy, be peacefully accepted by the mind; while if it leave the least opportunity for ambiguity in the future, it will to that extent cause mental uneasiness if not distress.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epictetus",
+     "kant",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "epictetus",
+      "heading": "**Epictetus**",
+      "quote": "I can only see what's happening now, not what's going to happen, but I can imagine and plan for it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kant",
+      "heading": "**Immanuel Kant**",
+      "quote": "The future is not yet, but it is not entirely unknown to us; for we can know what we must do in order to make it what we wish it to be.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "**William James**",
+      "quote": "The future is not a fixed and determinate thing, but a fluid and plastic reality, which we can shape and mold by our thoughts and actions.",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_mill_4",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "aristotle",
+     "mill"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "To measure the happiness of a life by its delights or pleasures, is to apply a false standard.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "aristotle",
+      "heading": "Aristotle",
+      "quote": "Pleasure then must be a good.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "by happiness is intended pleasure, and the absence of pain; by unhappiness, pain, and the privation of pleasure.",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     null,
+     "mill"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "I think happiness is about feeling good and avoiding pain, and that's what I try to aim for in life.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "Jeremy Bentham",
+      "quote": "The greatest happiness of the greatest number is the measure of right and wrong.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "Jeremy Bentham",
+      "quote": "An Introduction to the Principles of Morals and Legislation",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "It is better to be a human being dissatisfied than a pig satisfied.",
+      "status": "verbatim"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_epicurus_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "spinoza",
+     "lucretius"
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "Epicurus",
+      "quote": "The soul, reflecting the manifestations which are accomplished in the substance which environs it, realises in itself, in a virtue or power which belongs to it, the sensible affections, and immediately communicates them to the body",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "The mind does not express the actual existence of its body, nor does it imagine the modifications of the body as actual, except while the body endures",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "lucretius",
+      "heading": "Lucretius",
+      "quote": "But when soul is parted, Body's without all sense",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 3,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     null,
+     "hume",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": null,
+      "heading": "**1. René Descartes**",
+      "quote": "I think, therefore I am",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "**1. René Descartes**",
+      "quote": "I am a thinking thing, or a mind, or a soul, or an intellect, or a reason, or a spirit, or an angel, or a god.",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "hume",
+      "heading": "**2. David Hume**",
+      "quote": "The mind is a theatre, where several perceptions successively make their appearance",
+      "status": "not_found"
+     },
+     {
+      "thinker": "hume",
+      "heading": "**2. David Hume**",
+      "quote": "The mind is a kind of theatre, where several perceptions successively make their appearance.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**3. Daniel Dennett**",
+      "quote": "The mind is a product of the brain, and the brain is a product of evolution",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "**3. Daniel Dennett**",
+      "quote": "The mind is a product of the brain, and the brain is a product of evolution.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_mill_1",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "mill",
+     "kant",
+     "spinoza"
+    ],
+    "quotes": [
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "the liberty of expressing and publishing opinions may seem to fall under a different principle",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "the free man, in order to enjoy greater freedom, desires to possess the general rights of citizenship",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "absolute freedom of opinion and sentiment on all subjects",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "we assume ourselves free, in order that in the order of ends we may conceive ourselves as subject to moral laws",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "the liberty of expressing and publishing opinions may seem to fall under a different principle",
+      "status": "wrong_thinker"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "men are mistaken in thinking themselves free; their opinion is made up of consciousness of their own actions, and ignorance of the causes by which they are conditioned",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "spinoza",
+      "heading": "Baruch Spinoza",
+      "quote": "the liberty of expressing and publishing opinions may seem to fall under a different principle",
+      "status": "wrong_thinker"
+     }
+    ],
+    "n_citations": 0,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     null,
+     "rousseau",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": null,
+      "heading": "**John Locke**",
+      "quote": "The freedom to think and express ourselves",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": null,
+      "heading": "**John Locke**",
+      "quote": "the mind is, at first, a blank slate",
+      "status": "unverifiable"
+     },
+     {
+      "thinker": "rousseau",
+      "heading": "**Jean-Jacques Rousseau**",
+      "quote": "men are born free, but are everywhere in chains",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "the freedom to think and express oneself",
+      "status": "not_found"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_nietzsche_8",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "mill",
+     "nietzsche",
+     "kant"
+    ],
+    "quotes": [
+     {
+      "thinker": "mill",
+      "heading": "John Stuart Mill",
+      "quote": "This feeling in most individuals is much inferior in strength to their selfish feelings, and is often wanting altogether.",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "Friedrich Nietzsche",
+      "quote": "we want to increase their power, because we thus increase our own",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "kant",
+      "heading": "Immanuel Kant",
+      "quote": "an action of this kind, however proper, however amiable it may be, has nevertheless no true moral worth",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "nietzsche",
+     null
+    ],
+    "quotes": [
+     {
+      "thinker": "epicurus",
+      "heading": "**Epicurus**",
+      "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
+      "status": "not_found"
+     },
+     {
+      "thinker": null,
+      "heading": "**Ayn Rand**",
+      "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
+      "status": "unverifiable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g_hume_0",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "schopenhauer",
+     "william_james",
+     "hume"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "The present alone is true and actual; it is the only time which possesses full reality",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "The permanent presence of the sense of futurity in the mind has been strangely ignored by most writers",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "hume",
+      "heading": "David Hume",
+      "quote": "It is impossible, therefore, that any arguments from experience can prove this resemblance of the past to the future",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 9,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kant",
+     "hume",
+     null
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "m_buddha_0",
+   "grounded": {
+    "n_sections": 1,
+    "thinkers": [
+     "schopenhauer"
+    ],
+    "quotes": [
+     {
+      "thinker": "schopenhauer",
+      "heading": "Arthur Schopenhauer",
+      "quote": "more mistaken path to happiness than worldliness, revelry, high life: for the whole object of it is to transform our miserable existence into a succession of joys, delights and pleasures,--a process which cannot fail to result in disappointment and delusion",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 1,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "epicurus",
+     "rousseau",
+     "freud"
+    ],
+    "quotes": []
+   }
+  },
+  {
+   "id": "g_freud_7",
+   "grounded": {
+    "n_sections": 3,
+    "thinkers": [
+     "montaigne",
+     "seneca",
+     "william_james"
+    ],
+    "quotes": [
+     {
+      "thinker": "montaigne",
+      "heading": "Michel de Montaigne",
+      "quote": "we detest in others the defects which are more manifest in us",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "seneca",
+      "heading": "Seneca",
+      "quote": "obstinacy in exacting punishments",
+      "status": "verbatim"
+     },
+     {
+      "thinker": "william_james",
+      "heading": "William James",
+      "quote": "painful indeed they will be to listen to",
+      "status": "verbatim"
+     }
+    ],
+    "n_citations": 6,
+    "bad_citations": [],
+    "n_bad_citations": 0
+   },
+   "baseline": {
+    "n_sections": 3,
+    "thinkers": [
+     "kierkegaard",
+     "nietzsche",
+     "freud"
+    ],
+    "quotes": [
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Søren Kierkegaard**",
+      "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "kierkegaard",
+      "heading": "**Søren Kierkegaard**",
+      "quote": "The Sickness Unto Death",
+      "status": "not_found"
+     },
+     {
+      "thinker": "nietzsche",
+      "heading": "**Friedrich Nietzsche**",
+      "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
+      "status": "not_found"
+     },
+     {
+      "thinker": "freud",
+      "heading": "**Sigmund Freud**",
+      "quote": "The Interpretation of Dreams",
+      "status": "verbatim"
      }
     ]
    }
