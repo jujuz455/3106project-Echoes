@@ -12,17 +12,19 @@ Resumable: answers are appended to results/hallucination_answers.jsonl as they a
 """
 import argparse
 import csv
+import difflib
 import json
 import random
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from echoes.config import RESULTS_DIR  # noqa: E402
 from echoes.generate import _norm, baseline_answer, extract_quotes, quote_found  # noqa: E402
+from echoes.retrieval import tokenize  # noqa: E402
 from echoes.pipeline import Echoes, PipelineConfig, load_tuned_config  # noqa: E402
 from evaluate import load  # noqa: E402
 
@@ -62,6 +64,26 @@ def sections(answer):
 def field_text(body, field):
     m = re.search(rf"\*\*\s*{FIELDS[field]}\s*:?\s*\*\*:?\s*(.+)", body, flags=re.I)
     return m.group(1).strip() if m else ""
+
+
+PROFILE_FIELD = {"era": ("era", "school"), "problem": ("life_problem",), "response": ("response",)}
+
+
+def auto_label(text, prof, field):
+    """Grounded answers copy profile facts. If the claim matches the profile text, it is as
+    correct as the (hand-verified) profile -> label it automatically; otherwise leave it for a human."""
+    if not prof or not text:
+        return ""
+    t = _norm(re.sub(r"\[[^\]]*\]", " ", text))
+    parts = [_norm(prof[k]["text"]) for k in PROFILE_FIELD[field]]
+    if all(p in t for p in parts) or difflib.SequenceMatcher(None, t, " ".join(parts)).ratio() >= 0.85:
+        return "y (auto: matches profile)"
+    # shortened / reworded: (almost) every content word of the claim is in the profile text
+    words = [w for w in tokenize(t) if w not in {"he", "she", "his", "her"}]
+    pw = set(tokenize(" ".join(parts)) + tokenize(prof["name"]))
+    if words and sum(w in pw for w in words) / len(words) >= 0.9:
+        return "y (auto: all content words in profile)"
+    return ""
 
 
 def analyse(answer, profiles, corpus_all, corpus_by, evidence=None):
@@ -153,9 +175,12 @@ def main():
                 g["citations"] += a["n_citations"]
                 g["bad_citations"] += a["n_bad_citations"]
             for head, body in sections(r[sysname]):
-                for fld in ("problem", "response"):
-                    manual.append({"id": r["id"], "system": sysname, "thinker": thinker_of(head, echoes.profiles) or head,
-                                   "field": fld, "text": field_text(body, fld), "correct(y/n/partly)": "", "note": ""})
+                tid = thinker_of(head, echoes.profiles)
+                for fld in ("era", "problem", "response"):
+                    txt = field_text(body, fld)
+                    lab = auto_label(txt, echoes.profiles.get(tid), fld) if sysname == "grounded" else ""
+                    manual.append({"id": r["id"], "system": sysname, "thinker": tid or head, "field": fld,
+                                   "text": txt, "correct(y/n/partly)": lab, "note": ""})
         per_q.append(row)
 
     def pct(a, b):
@@ -190,8 +215,9 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(manual[0]) if manual else ["id"])
         w.writeheader()
         w.writerows(manual)
-    print(f"\nsaved -> results/hallucination_summary.txt, hallucination_checks.json, "
-          f"hallucination_manual.csv ({len(manual)} claims to label by hand)")
+    todo = Counter(m["system"] for m in manual if not m["correct(y/n/partly)"])
+    print(f"\nsaved -> results/hallucination_summary.txt, hallucination_checks.json, hallucination_manual.csv "
+          f"({len(manual)} claims; still to label by hand: grounded {todo['grounded']}, LLM-only {todo['baseline']})")
 
 
 if __name__ == "__main__":
