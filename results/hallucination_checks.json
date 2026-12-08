@@ -5,26 +5,30 @@
    "sections": 144,
    "answers_without_quote": 0,
    "thinkers_outside_corpus": 0,
-   "quotes": 158,
-   "verbatim": 131,
-   "answers_with_fabricated_quote": 5,
+   "quotes": 155,
+   "verbatim": 130,
+   "answers_with_fabricated_quote": 4,
    "citations": 235,
    "bad_citations": 0,
-   "wrong_thinker": 19,
-   "not_found": 8,
+   "wrong_thinker": 18,
+   "not_found": 7,
+   "skipped_title": 2,
+   "skipped_echo": 1,
    "unverifiable": 0,
    "verbatim_other": 0
   },
   "baseline": {
    "answers": 50,
    "sections": 150,
-   "answers_without_quote": 12,
+   "answers_without_quote": 27,
    "thinkers_outside_corpus": 20,
-   "answers_with_fabricated_quote": 38,
-   "quotes": 142,
-   "not_found": 111,
-   "unverifiable": 24,
-   "verbatim": 5,
+   "answers_with_fabricated_quote": 22,
+   "skipped_echo": 62,
+   "skipped_title": 14,
+   "quotes": 66,
+   "not_found": 46,
+   "verbatim": 2,
+   "unverifiable": 16,
    "wrong_thinker": 2,
    "verbatim_other": 0
   }
@@ -118,19 +122,19 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "I don't think God made the world for any purpose; things just follow from the way reality is.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "hume",
       "heading": "**David Hume**",
       "quote": "things just follow from the way reality is.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": null,
       "heading": "**Bertrand Russell**",
       "quote": "things just follow from the way reality is.",
-      "status": "unverifiable"
+      "status": "echo"
      }
     ]
    }
@@ -223,7 +227,7 @@
       "thinker": "kierkegaard",
       "heading": "**Søren Kierkegaard**",
       "quote": "The Sickness Unto Death",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "kierkegaard",
@@ -445,19 +449,19 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "schopenhauer",
       "heading": "**Arthur Schopenhauer**",
       "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "nietzsche",
       "heading": "**Friedrich Nietzsche**",
       "quote": "I'm so caught up in trying to escape my problems that I forget how miserable life can be when I'm not distracted.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -513,19 +517,19 @@
       "thinker": "epicurus",
       "heading": "Epicurus",
       "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "mill",
       "heading": "John Stuart Mill",
       "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "William James",
       "quote": "I think true happiness comes from a sense of calm and contentment, not just fleeting moments of excitement or pleasure.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -581,19 +585,19 @@
       "thinker": "epicurus",
       "heading": "Epicurus",
       "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "mill",
       "heading": "John Stuart Mill",
       "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kierkegaard",
       "heading": "Søren Kierkegaard",
       "quote": "I'd rather have a quiet life with no big pains than chase big highs that always come with big lows.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -655,7 +659,7 @@
       "thinker": "socrates_plato",
       "heading": "Plato",
       "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "socrates_plato",
@@ -667,7 +671,7 @@
       "thinker": "nietzsche",
       "heading": "Friedrich Nietzsche",
       "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "nietzsche",
@@ -679,7 +683,7 @@
       "thinker": "freud",
       "heading": "Sigmund Freud",
       "quote": "I think people get confused about what's really important because they're looking at the surface level of things instead of the deeper truth.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
@@ -790,19 +794,19 @@
       "thinker": "epicurus",
       "heading": "Epicurus",
       "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
       "heading": "Immanuel Kant",
       "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "William James",
       "quote": "I'd rather give up a small comfort now if it means I'll get something much better in the long run.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -914,19 +918,19 @@
       "thinker": "epictetus",
       "heading": "**Epictetus**",
       "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "I think it's more impressive when I do the right thing even when it goes against what I feel like doing.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -1000,7 +1004,7 @@
       "thinker": null,
       "heading": "**Ayn Rand**",
       "quote": "The Virtue of Selfishness",
-      "status": "unverifiable"
+      "status": "title"
      }
     ]
    }
@@ -1203,19 +1207,19 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "hume",
       "heading": "**David Hume**",
       "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "I think a lot of religious fear comes from people not understanding how nature actually works.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -1277,7 +1281,7 @@
       "thinker": "laozi",
       "heading": "Laozi",
       "quote": "Strength of the Weak",
-      "status": "wrong_thinker"
+      "status": "title"
      },
      {
       "thinker": "laozi",
@@ -1289,7 +1293,7 @@
       "thinker": "nietzsche",
       "heading": "Friedrich Nietzsche",
       "quote": "Strength of the Weak",
-      "status": "verbatim"
+      "status": "title"
      },
      {
       "thinker": "nietzsche",
@@ -1320,7 +1324,7 @@
       "thinker": "laozi",
       "heading": "Lao Tzu",
       "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "laozi",
@@ -1332,7 +1336,7 @@
       "thinker": "nietzsche",
       "heading": "Friedrich Nietzsche",
       "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "nietzsche",
@@ -1344,7 +1348,7 @@
       "thinker": "jung",
       "heading": "Carl Jung",
       "quote": "Water seems weak, but it can wear down stone, and I think being soft can be strong like that too.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "jung",
@@ -1443,7 +1447,7 @@
       "thinker": null,
       "heading": "**Alan Watts**",
       "quote": "When I am gone, nothing that happens to my body or the world will affect me, no matter what.",
-      "status": "unverifiable"
+      "status": "echo"
      }
     ]
    }
@@ -1598,13 +1602,13 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "Grounding for the Metaphysics of Morals",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "The Principles of Psychology",
-      "status": "not_found"
+      "status": "title"
      }
     ]
    }
@@ -1660,7 +1664,7 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "Critique of Pure Reason",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": null,
@@ -1722,7 +1726,7 @@
       "thinker": "epictetus",
       "heading": "**Epictetus**",
       "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "epictetus",
@@ -1734,7 +1738,7 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
@@ -1746,7 +1750,7 @@
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "I've learned that letting emotions dictate my actions usually ends in chaos, and it's better to stick with my own rational judgment.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
@@ -1802,19 +1806,19 @@
       "thinker": "epicurus",
       "heading": "Epicurus",
       "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "seneca",
       "heading": "Seneca",
       "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "William James",
       "quote": "I think it's silly to spend so much time thinking about dying when we should be focusing on living well.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -1864,7 +1868,7 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
@@ -1876,7 +1880,7 @@
       "thinker": "rousseau",
       "heading": "**Jean-Jacques Rousseau**",
       "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "rousseau",
@@ -1888,7 +1892,7 @@
       "thinker": null,
       "heading": "**Martin Buber**",
       "quote": "I think everyone's worth treating as an end in themselves, not just a means to an end, no matter what.",
-      "status": "unverifiable"
+      "status": "echo"
      },
      {
       "thinker": null,
@@ -1938,19 +1942,19 @@
       "thinker": "aristotle",
       "heading": "1. **Aristotle**",
       "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
       "heading": "2. **Immanuel Kant**",
       "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
       "heading": "3. **Sigmund Freud**",
       "quote": "The more time someone spends doing bad things, the more miserable they'll be, and punishment can actually be a relief.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -2000,7 +2004,7 @@
       "thinker": "nietzsche",
       "heading": "**Friedrich Nietzsche**",
       "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "nietzsche",
@@ -2012,7 +2016,7 @@
       "thinker": "sartre",
       "heading": "**Jean-Paul Sartre**",
       "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
-      "status": "unverifiable"
+      "status": "echo"
      },
      {
       "thinker": "sartre",
@@ -2024,7 +2028,7 @@
       "thinker": "schopenhauer",
       "heading": "**Arthur Schopenhauer**",
       "quote": "I feel like our choices and actions are just a way of imposing order on a chaotic world, and that's what gives them meaning.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "schopenhauer",
@@ -2049,7 +2053,7 @@
       "thinker": "montaigne",
       "heading": "Michel de Montaigne",
       "quote": "I can't really say I know anything for sure, and I'm kind of fine with that.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "montaigne",
@@ -2160,31 +2164,31 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "rousseau",
       "heading": "**Jean-Jacques Rousseau**",
       "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "rousseau",
       "heading": "**Jean-Jacques Rousseau**",
       "quote": "Discourse on the Origin of Inequality",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "When I do something kind, I'm just being myself and doing what comes naturally, and that feels right.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "The Will to Believe",
-      "status": "verbatim"
+      "status": "title"
      }
     ]
    }
@@ -2290,31 +2294,31 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "Grounding for the Metaphysics of Morals",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "The Ego and the Id",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "sartre",
       "heading": "**Jean-Paul Sartre**",
       "quote": "Deciding something isn't just a thought; it's like I'm giving myself an order and then obeying it.",
-      "status": "unverifiable"
+      "status": "echo"
      }
     ]
    }
@@ -2364,19 +2368,19 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "I think happiness is something we can earn through our choices and efforts, rather than just being given to us.",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -2531,7 +2535,7 @@
       "thinker": "nietzsche",
       "heading": "**Friedrich Nietzsche**",
       "quote": "Beyond Good and Evil",
-      "status": "verbatim"
+      "status": "title"
      },
      {
       "thinker": "kierkegaard",
@@ -2579,7 +2583,7 @@
       "thinker": "kant",
       "heading": "**Immanuel Kant**",
       "quote": "Critique of Practical Reason",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "kant",
@@ -2591,7 +2595,7 @@
       "thinker": "william_james",
       "heading": "**William James**",
       "quote": "The Varieties of Religious Experience",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "william_james",
@@ -2647,7 +2651,7 @@
       "thinker": "epictetus",
       "heading": "**Epictetus**",
       "quote": "I can only see what's happening now, not what's going to happen, but I can imagine and plan for it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kant",
@@ -2709,7 +2713,7 @@
       "thinker": "epicurus",
       "heading": "Epicurus",
       "quote": "I think happiness is about feeling good and avoiding pain, and that's what I try to aim for in life.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": null,
@@ -2881,7 +2885,7 @@
       "thinker": null,
       "heading": "**John Locke**",
       "quote": "The freedom to think and express ourselves",
-      "status": "unverifiable"
+      "status": "echo"
      },
      {
       "thinker": null,
@@ -2899,7 +2903,7 @@
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "the freedom to think and express oneself",
-      "status": "not_found"
+      "status": "echo"
      }
     ]
    }
@@ -2949,19 +2953,19 @@
       "thinker": "epicurus",
       "heading": "**Epicurus**",
       "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "nietzsche",
       "heading": "**Friedrich Nietzsche**",
       "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": null,
       "heading": "**Ayn Rand**",
       "quote": "I help others because it makes me feel more powerful and in control, and that's what really matters to me.",
-      "status": "unverifiable"
+      "status": "echo"
      }
     ]
    }
@@ -3083,31 +3087,31 @@
       "thinker": "kierkegaard",
       "heading": "**Søren Kierkegaard**",
       "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "kierkegaard",
       "heading": "**Søren Kierkegaard**",
       "quote": "The Sickness Unto Death",
-      "status": "not_found"
+      "status": "title"
      },
      {
       "thinker": "nietzsche",
       "heading": "**Friedrich Nietzsche**",
       "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "I think I'm capable of being really cruel to myself and others when I'm not even aware of it.",
-      "status": "not_found"
+      "status": "echo"
      },
      {
       "thinker": "freud",
       "heading": "**Sigmund Freud**",
       "quote": "The Interpretation of Dreams",
-      "status": "verbatim"
+      "status": "title"
      }
     ]
    }

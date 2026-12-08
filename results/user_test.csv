@@ -1,0 +1,3 @@
+time,tester,query,thinkers_shown,relevance,interest,comment,config
+2026-12-08T15:37:33,rcz,"life is a gift
+",boethius;seneca;william_james,3,2,ok,hybrid rewrite=True rerank=True profiles=True

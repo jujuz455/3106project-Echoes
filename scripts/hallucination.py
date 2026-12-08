@@ -86,12 +86,31 @@ def auto_label(text, prof, field):
     return ""
 
 
-def analyse(answer, profiles, corpus_all, corpus_by, evidence=None):
+MINOR = {"of", "the", "and", "to", "a", "an", "in", "on", "unto", "for", "or", "as", "at", "by", "with"}
+
+
+def not_a_quote(q, query):
+    """Quoted spans that are not claims about the thinker's words: the user's own sentence
+    echoed back, or a book title such as "The Sickness Unto Death"."""
+    nq, nu = set(_norm(q).split()), set(_norm(query).split())
+    if nq and len(nq & nu) / len(nq) >= 0.8:
+        return "echo"
+    words = [w for w in re.findall(r"[A-Za-z']+", q)]
+    if len(words) <= 8 and all(w[0].isupper() or w.lower() in MINOR for w in words):
+        return "title"
+    return None
+
+
+def analyse(answer, profiles, corpus_all, corpus_by, evidence=None, query=""):
     secs = sections(answer)
     quotes = []
     for head, body in secs:
         tid = thinker_of(head, profiles)
         for q in extract_quotes(body):
+            skip = not_a_quote(q, query)
+            if skip:
+                quotes.append({"thinker": tid, "heading": head, "quote": q, "status": skip})
+                continue
             in_corpus = quote_found(q, corpus_all)
             if tid in corpus_by:
                 own = quote_found(q, corpus_by[tid])
@@ -160,14 +179,18 @@ def main():
         row = {"id": r["id"]}
         for sysname in ("grounded", "baseline"):
             a = analyse(r[sysname], echoes.profiles, corpus_all, corpus_by,
-                        evidence=r["evidence"] if sysname == "grounded" else None)
+                        evidence=r["evidence"] if sysname == "grounded" else None, query=r["query"])
             row[sysname] = a
             g = agg[sysname]
             g["answers"] += 1
             g["sections"] += a["n_sections"]
-            g["answers_without_quote"] += not a["quotes"]
+            real = [q for q in a["quotes"] if q["status"] not in ("echo", "title")]
+            g["answers_without_quote"] += not real
             g["thinkers_outside_corpus"] += sum(t is None or t not in corpus_by for t in a["thinkers"])
             for q in a["quotes"]:
+                if q["status"] in ("echo", "title"):
+                    g["skipped_" + q["status"]] += 1
+                    continue
                 g["quotes"] += 1
                 g[q["status"]] += 1
             g["answers_with_fabricated_quote"] += any(q["status"] in ("not_found",) for q in a["quotes"])
@@ -189,10 +212,12 @@ def main():
     lines = [f"Hallucination check: {len(recs)} test-split sentences, LLM = {recs[0]['model'] if recs else '?'}",
              f"{'':34}{'grounded':>12}{'LLM-only':>12}"]
     G, B = agg["grounded"], agg["baseline"]
-    rows = [("quotes", G["quotes"], B["quotes"]),
+    rows = [("quoted user sentence / book title*", f"{G['skipped_echo']}/{G['skipped_title']}",
+             f"{B['skipped_echo']}/{B['skipped_title']}"),
+            ("quotes (excluding those)", G["quotes"], B["quotes"]),
             ("  verbatim, right thinker", pct(G["verbatim"], G["quotes"]), pct(B["verbatim"], B["quotes"])),
             ("  verbatim, but WRONG thinker", pct(G["wrong_thinker"], G["quotes"]), pct(B["wrong_thinker"], B["quotes"])),
-            ("  not in corpus (fabricated*)", pct(G["not_found"], G["quotes"]), pct(B["not_found"], B["quotes"])),
+            ("  not in corpus (fabricated**)", pct(G["not_found"], G["quotes"]), pct(B["not_found"], B["quotes"])),
             ("  thinker not in corpus (can't check)", pct(G["unverifiable"] + G["verbatim_other"], G["quotes"]),
              pct(B["unverifiable"] + B["verbatim_other"], B["quotes"])),
             ("answers with >=1 fabricated quote", pct(G["answers_with_fabricated_quote"], G["answers"]),
@@ -202,7 +227,9 @@ def main():
             ("thinkers named outside our corpus", G["thinkers_outside_corpus"], B["thinkers_outside_corpus"]),
             ("citations / invalid IDs", f"{G['citations']}/{G['bad_citations']}", "n/a")]
     lines += [f"{a:<34}{str(b):>12}{str(c):>12}" for a, b, c in rows]
-    lines.append("* for the LLM-only baseline 'not in corpus' means not in OUR translation of that thinker's texts:\n"
+    lines.append("* not counted as quotes: the person's own sentence echoed in quotation marks, or a\n"
+                 "  title-like span (<= 8 capitalised words, e.g. a book title).")
+    lines.append("** for the LLM-only baseline 'not in corpus' means not in OUR translation of that thinker's texts:\n"
                  "  a real quote from a different translation or a book we don't have also lands here, so check\n"
                  "  a sample of these by hand before calling them fabricated.")
     report = "\n".join(lines)
